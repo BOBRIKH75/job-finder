@@ -112,7 +112,10 @@
     "us_score": 1,
     "us_reasons": [
       "corp-domain"
-    ]
+    ],
+    "last_contact": "2026-11-28T21:18:19.925996",
+    "followed_up": true,
+    "followup_date": "2026-11-28T21:18:19.925996"
   },
   "ef332080a34a": {
     "email": "jobs@fiserv.com",
@@ -316,6 +319,34 @@
     "last_contact": "2026-11-28T02:16:58.212473",
     "job": "Java Developer C2C",
     "company": "Aquent",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
+  },
+  "20717112a1a2": {
+    "email": "hr@nike.com",
+    "date": "2026-11-28T21:24:09.995390",
+    "last_contact": "2026-11-28T21:24:09.995390",
+    "job": "Java Developer C2C",
+    "company": "Nike",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
+  },
+  "0a00e5cb755c": {
+    "email": "jobs@cloudandthings.com",
+    "date": "2026-11-28T21:24:12.224602",
+    "last_contact": "2026-11-28T21:24:12.224602",
+    "job": "Java Developer C2C",
+    "company": "Cloud and Things",
     "recruiter": "Recruiting Team",
     "title": "Recruiter",
     "source": "smtp_verified",
