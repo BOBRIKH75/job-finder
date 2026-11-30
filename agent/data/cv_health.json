@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T22:21:07.016638+00:00",
+  "generated_at": "2026-11-30T23:21:31.447523+00:00",
   "runner": {
     "status": "offline",
     "busy": null,
-    "offline_hours": 5.2
+    "offline_hours": 6.2
   },
   "platforms": {
     "indeed": {
@@ -47,10 +47,11 @@
     "expiry_indeed",
     "expiry_dice"
   ],
-  "alerts_sent": [],
+  "alerts_sent": [
+    "expiry_indeed"
+  ],
   "alerts_suppressed": [
     "runner_offline",
-    "expiry_indeed",
     "expiry_dice"
   ]
 }
