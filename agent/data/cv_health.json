@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T20:10:29.189072+00:00",
+  "generated_at": "2026-11-30T21:10:49.540195+00:00",
   "runner": {
     "status": "offline",
     "busy": null,
-    "offline_hours": 3.0
+    "offline_hours": 4.0
   },
   "platforms": {
     "indeed": {
@@ -28,7 +28,7 @@
       "last_conclusion": "success",
       "expiry_detected": false,
       "confirmed_24h": 25,
-      "confirmed_7d": 167
+      "confirmed_7d": 165
     },
     "linkedin": {
       "last_success": "2026-11-30T02:59:59Z",
@@ -41,7 +41,7 @@
   },
   "gmail_ok": true,
   "total_confirmed_24h": 47,
-  "total_confirmed_7d": 291,
+  "total_confirmed_7d": 289,
   "problems": [
     "runner_offline",
     "expiry_indeed",
