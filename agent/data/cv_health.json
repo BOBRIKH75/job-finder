@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-01T13:52:18.735841+00:00",
+  "generated_at": "2026-12-01T14:53:34.262615+00:00",
   "runner": {
     "status": "online",
-    "busy": true,
+    "busy": false,
     "offline_hours": 0
   },
   "platforms": {
     "indeed": {
       "last_success": "2026-11-25T20:04:05Z",
-      "last_run": "2026-12-01T13:25:20Z",
+      "last_run": "2026-12-01T14:26:07Z",
       "last_conclusion": "failure",
       "expiry_detected": true,
       "confirmed_24h": 0,
       "confirmed_7d": 1
     },
     "dice": {
-      "last_success": "2026-12-01T11:53:11Z",
-      "last_run": "2026-12-01T11:53:11Z",
+      "last_success": "2026-12-01T13:58:02Z",
+      "last_run": "2026-12-01T13:58:02Z",
       "last_conclusion": "success",
       "expiry_detected": true,
-      "confirmed_24h": 47,
-      "confirmed_7d": 148
+      "confirmed_24h": 45,
+      "confirmed_7d": 150
     },
     "greenhouse": {
       "last_success": "2026-12-01T13:37:55Z",
@@ -40,8 +40,8 @@
     }
   },
   "gmail_ok": true,
-  "total_confirmed_24h": 59,
-  "total_confirmed_7d": 316,
+  "total_confirmed_24h": 57,
+  "total_confirmed_7d": 318,
   "problems": [
     "expiry_indeed",
     "zero_indeed",
