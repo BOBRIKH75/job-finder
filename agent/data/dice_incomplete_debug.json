@@ -6,56 +6,6 @@
 "",
 "",
 "Continue Application",
-"Create alert"
-],
-"heads": [
-"Software engineer",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Company Info"
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Software engineer",
-"ts": 1795220477
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
-"Create alert",
-"",
-"",
-"Full Stack Java Developer",
-"",
-"",
-"Full Stack Java Developer-  Ne"
-],
-"heads": [
-"Application Developer UTA-JB-00017",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Job Description"
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Application Developer UTA-JB-00017",
-"ts": 1795294929
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
 "Create alert",
 "",
 "",
@@ -644,5 +594,61 @@
 "path": "https://www.dice.com/job-detail/ID",
 "title": "Senior Forward Deployed Engineer (FDE)",
 "ts": 1796097216
+},
+{
+"btns": [
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Show more",
+"Create alert",
+"",
+"",
+"Sr Java Developer",
+"",
+""
+],
+"heads": [
+"Senior Software Engineer \u2013 Java",
+"Dice Job Match Score\u2122",
+"Job Details",
+"Skills",
+"Summary",
+"Similar Jobs"
+],
+"dialog": false,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "Senior Software Engineer \u2013 Java",
+"ts": 1796202054
+},
+{
+"btns": [
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Create alert",
+"",
+"",
+"Forward Deployed Engineer",
+"",
+"",
+"Senior Staff Forward Deployed "
+],
+"heads": [
+"Senior Forward Deployed Engineer (FDE)",
+"Dice Job Match Score\u2122",
+"Job Details",
+"Skills",
+"Summary",
+"Similar Jobs"
+],
+"dialog": false,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "Senior Forward Deployed Engineer (FDE)",
+"ts": 1796202705
 }
 ]
