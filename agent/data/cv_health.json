@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:16:00.882209+00:00",
+  "generated_at": "2026-12-03T04:16:48.122344+00:00",
   "runner": {
     "status": "online",
     "busy": false,
@@ -8,7 +8,7 @@
   "platforms": {
     "indeed": {
       "last_success": "2026-11-25T20:04:05Z",
-      "last_run": "2026-12-03T02:28:15Z",
+      "last_run": "2026-12-03T03:29:12Z",
       "last_conclusion": "failure",
       "expiry_detected": true,
       "confirmed_24h": 0,
@@ -48,11 +48,12 @@
     "expiry_dice",
     "zero_linkedin"
   ],
-  "alerts_sent": [],
+  "alerts_sent": [
+    "zero_indeed",
+    "zero_linkedin"
+  ],
   "alerts_suppressed": [
     "expiry_indeed",
-    "zero_indeed",
-    "expiry_dice",
-    "zero_linkedin"
+    "expiry_dice"
   ]
 }
