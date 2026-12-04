@@ -1925,6 +1925,11 @@ def main():
 
         if not _ensure_login():
             print("  \U0001F6D1 LOGIN_REQUIRED: automatic login failed - cannot apply logged out")
+            try:
+                import indeed_login as _il
+                _il.alert_login_required()
+            except Exception:
+                pass
             print("::error::Indeed session expired (LOGIN_REQUIRED). "
                   "Run: python3 agent/refresh_session_secrets.py --site indeed")
             b.close()

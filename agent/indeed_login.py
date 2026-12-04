@@ -18,22 +18,59 @@ from email.utils import parsedate_to_datetime
 sys.path.insert(0, '.')
 sys.path.insert(0, 'src')
 
+import json
+
 # Protected pages that bounce to secure.indeed.com/auth when logged out. secure.indeed.com/settings/account
-# is NOT used: since ~2026-11-25 it asks for re-auth even with a valid session (false "LOGGED OUT").
-# Logged in if ANY page stays on its own host, so one page changing again does not break login.
-# Override with INDEED_LOGIN_CHECK_URLS (comma-separated).
+# was the only check until 2026-11-25, when it started asking for re-auth even with a valid session
+# (false "LOGGED OUT" -> every run failed for 8 days). Now SELF-HEALING:
+#   - the page that last proved a login is tried first (learned, saved in STATE_FILE),
+#   - then the defaults, then wider candidates; the first one that works is remembered,
+#   - so if Indeed breaks one page again, the next page takes over and is learned automatically.
+# Override the list with INDEED_LOGIN_CHECK_URLS (comma-separated).
 CHECK_URLS = tuple(u.strip() for u in os.environ.get(
     'INDEED_LOGIN_CHECK_URLS',
     'https://myjobs.indeed.com/applied,https://messages.indeed.com/conversations').split(',') if u.strip())
+EXTRA_CHECK_URLS = ('https://myjobs.indeed.com/saved', 'https://profile.indeed.com/',
+                    'https://secure.indeed.com/settings/account')
+# Kept OUTSIDE the checkout (actions/checkout wipes it), next to the persistent browser profile.
+STATE_FILE = os.environ.get('INDEED_LOGIN_STATE') or os.path.expanduser('~/.cv-indeed-login.json')
+# Indeed throttles sign-in codes: ~30 requests/day on 2026-11-26..12-03 -> no more codes sent.
+MAX_CODE_REQUESTS_PER_DAY = int(os.environ.get('INDEED_MAX_CODE_REQUESTS', '4'))
+ALERT_EVERY_SEC = 6 * 3600
+
+
+def _state() -> dict:
+    try:
+        with open(STATE_FILE) as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+def _save_state(st: dict) -> None:
+    try:
+        with open(STATE_FILE, 'w') as f:
+            json.dump(st, f, indent=1)
+    except Exception as e:
+        print(f"  \u26a0 login state not saved: {str(e)[:60]}")
 
 
 def _short(url):
     return (url or '').split('?')[0][:80]
 
 
+def _check_order() -> list:
+    learned = _state().get('check_url')
+    out = []
+    for u in ([learned] if learned else []) + list(CHECK_URLS) + list(EXTRA_CHECK_URLS):
+        if u and u not in out:
+            out.append(u)
+    return out
+
+
 def is_logged_in(page) -> bool:
     """Logged in iff a protected page does NOT bounce to the /auth sign-in page."""
-    for check_url in CHECK_URLS:
+    for check_url in _check_order():
         try:
             page.goto(check_url, wait_until='domcontentloaded', timeout=45000)
             time.sleep(4)
@@ -42,10 +79,52 @@ def is_logged_in(page) -> bool:
             ok = '/auth' not in u and 'login' not in u and check_url.split('/')[2] in u
             print(f"  \U0001F510 login check: {'LOGGED IN' if ok else 'LOGGED OUT'} at {_short(page.url)}")
             if ok:
+                st = _state()
+                if st.get('check_url') != check_url:
+                    print(f"  \U0001F9E0 learned login-check page: {_short(check_url)}")
+                st.update(check_url=check_url, last_ok=int(time.time()))
+                _save_state(st)
                 return True
         except Exception as e:
             print(f"  \u26a0 login check error: {str(e)[:60]}")
     return False
+
+
+def _code_budget_left() -> bool:
+    """False when we already asked Indeed for too many codes in 24h (avoid getting throttled)."""
+    now = time.time()
+    st = _state()
+    recent = [t for t in st.get('code_requests', []) if now - t < 86400]
+    if len(recent) >= MAX_CODE_REQUESTS_PER_DAY:
+        print(f"  \u23f8 skip email-code login: {len(recent)} codes requested in 24h "
+              f"(max {MAX_CODE_REQUESTS_PER_DAY}, Indeed throttles more)")
+        return False
+    st['code_requests'] = recent + [now]
+    _save_state(st)
+    return True
+
+
+def alert_login_required() -> None:
+    """Phone push (ntfy) + GitHub error so a real logout is fixed in hours, not days."""
+    st = _state()
+    if time.time() - st.get('last_alert', 0) < ALERT_EVERY_SEC:
+        return
+    topic = os.environ.get('NTFY_TOPIC', '')
+    if not topic:
+        return
+    try:
+        import urllib.request
+        body = ("Indeed bot is logged out and auto-login failed. On the runner laptop: "
+                "open Chrome, sign in to indeed.com. The next run picks the session up itself.")
+        req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body.encode(), method='POST',
+                                     headers={'Title': 'Indeed login needed', 'Priority': 'high',
+                                              'Tags': 'warning'})
+        urllib.request.urlopen(req, timeout=10)
+        st['last_alert'] = int(time.time())
+        _save_state(st)
+        print("  \U0001F4F2 login-needed alert sent")
+    except Exception as e:
+        print(f"  \u26a0 alert failed: {str(e)[:60]}")
 
 
 def _cf(page):
@@ -134,6 +213,8 @@ def _first(page, sels):
 def _login_email_code(page) -> bool:
     em = os.environ.get('INDEED_EMAIL') or os.environ.get('GMAIL_USER', '')
     if not em:
+        return False
+    if not _code_budget_left():
         return False
     page.goto('https://secure.indeed.com/auth?hl=en_US&continue=https%3A%2F%2Fwww.indeed.com%2F',
               wait_until='domcontentloaded', timeout=45000)

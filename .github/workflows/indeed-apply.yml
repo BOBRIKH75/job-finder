@@ -131,6 +131,7 @@ jobs:
           INDEED_COOKIES: ${{ secrets.INDEED_COOKIES }}
           GMAIL_USER: ${{ secrets.GMAIL_USER }}                   # email-code auto-login fallback
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}   # when the session really expires
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}                   # phone alert if login is truly lost
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           NOPECHA_API_KEY: ${{ secrets.NOPECHA_API_KEY || '' }}   # optional: empty is tolerated (feature skipped)
           CAPSOLVER_KEY: ${{ secrets.CAPSOLVER_KEY }}
