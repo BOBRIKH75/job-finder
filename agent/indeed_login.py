@@ -18,7 +18,13 @@ from email.utils import parsedate_to_datetime
 sys.path.insert(0, '.')
 sys.path.insert(0, 'src')
 
-CHECK_URL = 'https://secure.indeed.com/settings/account'
+# Protected pages that bounce to secure.indeed.com/auth when logged out. secure.indeed.com/settings/account
+# is NOT used: since ~2026-11-25 it asks for re-auth even with a valid session (false "LOGGED OUT").
+# Logged in if ANY page stays on its own host, so one page changing again does not break login.
+# Override with INDEED_LOGIN_CHECK_URLS (comma-separated).
+CHECK_URLS = tuple(u.strip() for u in os.environ.get(
+    'INDEED_LOGIN_CHECK_URLS',
+    'https://myjobs.indeed.com/applied,https://messages.indeed.com/conversations').split(',') if u.strip())
 
 
 def _short(url):
@@ -26,18 +32,20 @@ def _short(url):
 
 
 def is_logged_in(page) -> bool:
-    """Logged in iff a protected account page does NOT bounce to the /auth sign-in page."""
-    try:
-        page.goto(CHECK_URL, wait_until='domcontentloaded', timeout=45000)
-        time.sleep(4)
-        _cf(page)
-        u = (page.url or '').lower()
-        ok = 'secure.indeed.com' in u and '/auth' not in u and 'login' not in u
-        print(f"  \U0001F510 login check: {'LOGGED IN' if ok else 'LOGGED OUT'} at {_short(page.url)}")
-        return ok
-    except Exception as e:
-        print(f"  \u26a0 login check error: {str(e)[:60]}")
-        return False
+    """Logged in iff a protected page does NOT bounce to the /auth sign-in page."""
+    for check_url in CHECK_URLS:
+        try:
+            page.goto(check_url, wait_until='domcontentloaded', timeout=45000)
+            time.sleep(4)
+            _cf(page)
+            u = (page.url or '').lower()
+            ok = '/auth' not in u and 'login' not in u and check_url.split('/')[2] in u
+            print(f"  \U0001F510 login check: {'LOGGED IN' if ok else 'LOGGED OUT'} at {_short(page.url)}")
+            if ok:
+                return True
+        except Exception as e:
+            print(f"  \u26a0 login check error: {str(e)[:60]}")
+    return False
 
 
 def _cf(page):
