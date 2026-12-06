@@ -1,19 +1,5 @@
 [
 {
-"jid": "878b8d1d-9f41-4c50-9b53-352c9299911c",
-"title": "Senior Application Developer",
-"company": "Equifax",
-"result": "email_confirmed",
-"ts": 1795361182.1880589
-},
-{
-"jid": "40cc7f2c-b642-443b-893e-1afbedc939c0",
-"title": "Senior Software Engineer - Contact Center",
-"company": "Macy's",
-"result": "email_confirmed",
-"ts": 1795361221.9173608
-},
-{
 "jid": "bb54c6fc-ca43-4fc0-bd16-fd5fd85ccc67",
 "title": "Software engineer",
 "company": "Wise Equation Solutions Inc.",
@@ -6690,5 +6676,33 @@
 "company": "Nexylum Global LLC",
 "result": "incomplete",
 "ts": 1796554995.2838888
+},
+{
+"jid": "9314d3b7-ed3a-4502-80c5-fdac0d73682f",
+"title": "Java Developer",
+"company": "SSN Group LLC",
+"result": "already_applied",
+"ts": 1796577358.835642
+},
+{
+"jid": "0db581f8-b6cb-43aa-8f28-f381e883c18d",
+"title": "Lead Software Engineer - Java / React / Agentic AI",
+"company": "Luxoft",
+"result": "email_confirmed",
+"ts": 1796577400.793705
+},
+{
+"jid": "bac89a73-476e-4eb2-9c3c-4b74b54d8815",
+"title": "Java full Stack developer",
+"company": "Vneed Tech Solutions, LLC",
+"result": "already_applied",
+"ts": 1796577456.94205
+},
+{
+"jid": "e73953be-cf9c-4307-9000-845b558a186d",
+"title": "Java full sack developer",
+"company": "Vneed Tech Solutions, LLC",
+"result": "email_confirmed",
+"ts": 1796577495.853487
 }
 ]
