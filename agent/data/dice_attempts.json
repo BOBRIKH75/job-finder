@@ -1,33 +1,5 @@
 [
 {
-"jid": "eb6c3caf-4ff0-4b32-8682-94999587c298",
-"title": "Backend Engineer",
-"company": "System One",
-"result": "email_confirmed",
-"ts": 1795634219.505675
-},
-{
-"jid": "774481cd-22c9-4805-af4d-7af142f30666",
-"title": "Senior Software Engineer",
-"company": "V-CENTRIX-US LLC",
-"result": "email_confirmed",
-"ts": 1795634265.1627781
-},
-{
-"jid": "bc00cfbb-2fbf-496c-89ca-e699459ab93f",
-"title": "Java/AWS Fullstack Developer",
-"company": "Allwyn Corporation",
-"result": "email_confirmed",
-"ts": 1795634305.4227011
-},
-{
-"jid": "009081f8-6acd-4ecc-9fa2-8d7455b50477",
-"title": "Java developer with strong Angular",
-"company": "I-Link Solutions",
-"result": "email_confirmed",
-"ts": 1795634339.31812
-},
-{
 "jid": "a82280a6-d890-4f04-9ac3-cc8bb680ad0a",
 "title": "Backend Engineer",
 "company": "System One",
@@ -4588,7 +4560,7 @@
 "jid": "5ba9fe54-9848-4d98-8c4e-464adc0472b9",
 "title": "Java Full Stack Developer",
 "company": "NGTalentTech Group LLC",
-"result": "submitted",
+"result": "email_confirmed",
 "ts": 1796842755.857795
 },
 {
@@ -4646,5 +4618,75 @@
 "company": "Tekgeminus Solutions Inc.",
 "result": "email_confirmed",
 "ts": 1796843163.535972
+},
+{
+"jid": "f4b23e52-606e-456c-9887-f91a1bea654c",
+"title": "Java Senior Developer",
+"company": "Cloud and Things",
+"result": "already_applied",
+"ts": 1796849865.057378
+},
+{
+"jid": "cbaeb28b-ae03-482a-86d9-6c8ca7034915",
+"title": "Senior AWS Applications Architect (Java)",
+"company": "REQT Consulting LLCREQT Consulting LLC",
+"result": "incomplete",
+"ts": 1796849939.927237
+},
+{
+"jid": "a1582914-6b93-4acc-bf30-7a254f16944c",
+"title": "Sr.  Full Stack Java Developer (Microservices)",
+"company": "M9 Consulting",
+"result": "email_confirmed",
+"ts": 1796849975.006301
+},
+{
+"jid": "febd6d2b-6b15-45c1-9811-a2689054816a",
+"title": "Java Developer with SAAS Products Exp",
+"company": "Visionary Innovative Technology Solutions",
+"result": "email_confirmed",
+"ts": 1796850009.568681
+},
+{
+"jid": "e7c3038c-0c7b-47f8-a990-b37a3434623c",
+"title": "Senior FICO Blaze Developer",
+"company": "KaashTech LLC",
+"result": "email_confirmed",
+"ts": 1796850046.8056571
+},
+{
+"jid": "4729d1b9-7868-487c-b8e4-53d04381ce12",
+"title": "Full Stack Developer",
+"company": "Decisive Point Consulting Group",
+"result": "incomplete",
+"ts": 1796850127.608288
+},
+{
+"jid": "4e74508e-7983-46b5-9af7-552190daa1f6",
+"title": "Java/Python Fullstack Engineer",
+"company": "Eliassen Group",
+"result": "email_confirmed",
+"ts": 1796850174.9740229
+},
+{
+"jid": "51ca082c-7d15-47d0-a545-e8f5981cdef9",
+"title": "Java Full Stack Developer- W2 Only",
+"company": "NGTalentTech Group LLC",
+"result": "email_confirmed",
+"ts": 1796850216.135329
+},
+{
+"jid": "1dc9e731-a714-4b5f-bb23-cf64472984e5",
+"title": "Java Full stack Lead",
+"company": "SATCON Inc",
+"result": "email_confirmed",
+"ts": 1796850341.394447
+},
+{
+"jid": "48d03754-a5b9-4c64-82e7-1546fcb9e888",
+"title": "AWS JAVA Full Stack",
+"company": "Digipulse Technologies, Inc",
+"result": "email_confirmed",
+"ts": 1796850376.25265
 }
 ]

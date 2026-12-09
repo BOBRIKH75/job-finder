@@ -9,57 +9,6 @@
 "Create alert",
 "",
 "",
-"AI Developer",
-"",
-"",
-"AI Developer"
-],
-"heads": [
-"Java Developer with AI",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Similar Jobs"
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Java Developer with AI",
-"ts": 1796282282
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
-"Show more",
-"Create alert"
-],
-"heads": [
-"Kafka Solution Engineer Lead",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Company Info"
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Kafka Solution Engineer Lead",
-"ts": 1796282692
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
-"Create alert",
-"",
-"",
 "Senior Java Developer"
 ],
 "heads": [
@@ -628,5 +577,61 @@
 "path": "https://www.dice.com/job-detail/ID",
 "title": "Gen AI Software Engineer \u2013 Java Full Sta",
 "ts": 1796804456
+},
+{
+"btns": [
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Show more",
+"Create alert",
+"",
+"",
+"Cloud Architect (AWS)",
+"",
+""
+],
+"heads": [
+"Senior AWS Applications Architect (Java)",
+"Dice Job Match Score\u2122",
+"Job Details",
+"Skills",
+"Summary",
+"Role overview"
+],
+"dialog": false,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "Senior AWS Applications Architect (Java)",
+"ts": 1796849939
+},
+{
+"btns": [
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Create alert",
+"",
+"",
+"Software Engineer Lead - AI He",
+"",
+"",
+"Full Stack AI Python Engineer"
+],
+"heads": [
+"Full Stack Developer",
+"Dice Job Match Score\u2122",
+"Job Details",
+"Skills",
+"Summary",
+"Similar Jobs"
+],
+"dialog": false,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "Full Stack Developer",
+"ts": 1796850127
 }
 ]
