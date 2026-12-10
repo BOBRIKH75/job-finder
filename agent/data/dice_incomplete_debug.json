@@ -6,31 +6,6 @@
 "",
 "",
 "Continue Application",
-"Create alert",
-"",
-"",
-"Senior Java Developer"
-],
-"heads": [
-"Mid Java Developer",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Company Info"
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Mid Java Developer",
-"ts": 1796282952
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
 "Show more",
 "Create alert",
 "",
@@ -633,5 +608,33 @@
 "path": "https://www.dice.com/job-detail/ID",
 "title": "Full Stack Developer",
 "ts": 1796850127
+},
+{
+"btns": [
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Create alert",
+"",
+"",
+"Staff Software Engineer, Full ",
+"",
+"",
+"Senior Software Engineer, Full"
+],
+"heads": [
+"Full Stack Developer (VESEE)",
+"Dice Job Match Score\u2122",
+"Job Details",
+"Skills",
+"Summary",
+"Similar Jobs"
+],
+"dialog": false,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "Full Stack Developer (VESEE)",
+"ts": 1796919914
 }
 ]
