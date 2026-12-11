@@ -10,7 +10,10 @@
     "us_score": 1,
     "us_reasons": [
       "corp-domain"
-    ]
+    ],
+    "last_contact": "2026-12-11T06:56:45.884676",
+    "followed_up": true,
+    "followup_date": "2026-12-11T06:56:45.884676"
   },
   "6808d305d358": {
     "email": "return.kl@novacruitix.com",
@@ -28,7 +31,10 @@
     "company": "Prominent",
     "url": "https://www.linkedin.com/jobs/view/4478804473",
     "recruiter": "return kL",
-    "source": "linkedin+guess"
+    "source": "linkedin+guess",
+    "last_contact": "2026-12-11T06:56:45.884676",
+    "followed_up": true,
+    "followup_date": "2026-12-11T06:56:45.884676"
   },
   "70dfbe0b71e2": {
     "email": "return.kl@apexsystems.com",
@@ -37,7 +43,10 @@
     "company": "Apex Systems",
     "url": "https://www.linkedin.com/jobs/view/4497870165",
     "recruiter": "return kL",
-    "source": "linkedin+guess"
+    "source": "linkedin+guess",
+    "last_contact": "2026-12-11T06:56:45.884676",
+    "followed_up": true,
+    "followup_date": "2026-12-11T06:56:45.884676"
   },
   "21c063861840": {
     "email": "return.kl@icf.com",
@@ -46,7 +55,10 @@
     "company": "ICF",
     "url": "https://www.linkedin.com/jobs/view/4494702827",
     "recruiter": "return kL",
-    "source": "linkedin+guess"
+    "source": "linkedin+guess",
+    "last_contact": "2026-12-11T06:56:45.884676",
+    "followed_up": true,
+    "followup_date": "2026-12-11T06:56:45.884676"
   },
   "1f84475cc3df": {
     "email": "return.kl@redcedarconsultancyllc.com",
@@ -64,7 +76,10 @@
     "company": "Conduent",
     "url": "https://www.linkedin.com/jobs/view/4387575426",
     "recruiter": "return kL",
-    "source": "linkedin+guess"
+    "source": "linkedin+guess",
+    "last_contact": "2026-12-11T06:56:45.884676",
+    "followed_up": true,
+    "followup_date": "2026-12-11T06:56:45.884676"
   },
   "91a0f849c94c": {
     "email": "hr@viseo.com",
@@ -169,6 +184,20 @@
     "last_contact": "2026-12-10T08:36:44.776925",
     "job": "Java Developer C2C",
     "company": "Aquent",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
+  },
+  "4a2e6b281e42": {
+    "email": "info@ltm.com",
+    "date": "2026-12-11T07:02:08.677596",
+    "last_contact": "2026-12-11T07:02:08.677596",
+    "job": "Java Developer C2C",
+    "company": "LTM",
     "recruiter": "Recruiting Team",
     "title": "Recruiter",
     "source": "smtp_verified",
