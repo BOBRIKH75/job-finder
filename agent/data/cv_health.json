@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:11:39.637556+00:00",
+  "generated_at": "2026-12-11T14:12:25.235473+00:00",
   "runner": {
     "status": "online",
     "busy": true,
@@ -7,11 +7,11 @@
   },
   "platforms": {
     "indeed": {
-      "last_success": "2026-12-11T12:16:20Z",
-      "last_run": "2026-12-11T12:16:20Z",
+      "last_success": "2026-12-11T13:15:35Z",
+      "last_run": "2026-12-11T13:15:35Z",
       "last_conclusion": "success",
       "expiry_detected": true,
-      "confirmed_24h": 6,
+      "confirmed_24h": 4,
       "confirmed_7d": 32
     },
     "dice": {
@@ -20,15 +20,15 @@
       "last_conclusion": "success",
       "expiry_detected": true,
       "confirmed_24h": 30,
-      "confirmed_7d": 234
+      "confirmed_7d": 227
     },
     "greenhouse": {
-      "last_success": "2026-12-11T12:09:03Z",
-      "last_run": "2026-12-11T12:09:03Z",
+      "last_success": "2026-12-11T14:10:36Z",
+      "last_run": "2026-12-11T14:10:36Z",
       "last_conclusion": "success",
       "expiry_detected": false,
-      "confirmed_24h": 14,
-      "confirmed_7d": 71
+      "confirmed_24h": 13,
+      "confirmed_7d": 72
     },
     "linkedin": {
       "last_success": "2026-12-11T11:15:34Z",
@@ -40,8 +40,8 @@
     }
   },
   "gmail_ok": true,
-  "total_confirmed_24h": 50,
-  "total_confirmed_7d": 337,
+  "total_confirmed_24h": 47,
+  "total_confirmed_7d": 331,
   "problems": [
     "expiry_indeed",
     "expiry_dice",
