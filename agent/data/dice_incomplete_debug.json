@@ -6,31 +6,6 @@
 "",
 "",
 "Continue Application",
-"Create alert",
-"",
-"",
-"Senior Java Developer"
-],
-"heads": [
-"Mid Java Developer",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Company Info"
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Mid Java Developer",
-"ts": 1796375362
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
 "Show more",
 "Create alert",
 "",
@@ -638,5 +613,33 @@
 "path": "https://www.dice.com/job-detail/ID",
 "title": "Java Full stack Developer",
 "ts": 1797030708
+},
+{
+"btns": [
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Show more",
+"Create alert",
+"",
+"",
+"Java/Python Fullstack Engineer",
+"",
+""
+],
+"heads": [
+"Senior AWS Applications Architect (Java)",
+"Dice Job Match Score\u2122",
+"Job Details",
+"Skills",
+"Summary",
+"Role overview"
+],
+"dialog": false,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "Senior AWS Applications Architect (Java)",
+"ts": 1797037770
 }
 ]
