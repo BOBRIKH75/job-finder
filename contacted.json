@@ -52,7 +52,10 @@
     "us_score": 1,
     "us_reasons": [
       "corp-domain"
-    ]
+    ],
+    "last_contact": "2026-12-15T11:00:52.714611",
+    "followed_up": true,
+    "followup_date": "2026-12-15T11:00:52.714611"
   },
   "50d7170dab9c": {
     "email": "careers@intellibus.com",
@@ -116,6 +119,48 @@
     "last_contact": "2026-12-14T04:38:51.546834",
     "job": "Java Developer C2C",
     "company": "Virtusa",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
+  },
+  "e4df1159077c": {
+    "email": "info@allitsolutionsllc.com",
+    "date": "2026-12-15T11:05:04.954406",
+    "last_contact": "2026-12-15T11:05:04.954406",
+    "job": "Java Developer C2C",
+    "company": "All IT Solutions LLC",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
+  },
+  "2033299ae3c5": {
+    "email": "careers@charterglobal.com",
+    "date": "2026-12-15T11:05:07.037530",
+    "last_contact": "2026-12-15T11:05:07.037530",
+    "job": "Java Developer C2C",
+    "company": "Charter Global",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
+  },
+  "d3e6444600ad": {
+    "email": "careers@ustechsolutions.com",
+    "date": "2026-12-15T11:05:09.115703",
+    "last_contact": "2026-12-15T11:05:09.115703",
+    "job": "Java Developer C2C",
+    "company": "US Tech Solutions",
     "recruiter": "Recruiting Team",
     "title": "Recruiter",
     "source": "smtp_verified",
