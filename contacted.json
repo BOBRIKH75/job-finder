@@ -278,5 +278,46 @@
     "replied": false,
     "bounced": true,
     "re_engage_count": 0
+  },
+  "fc46b3b4cb3c": {
+    "email": "deajhunnafagan@gmail.com",
+    "date": "2026-12-17T23:03:14.101080",
+    "job": "Software Test Engineer",
+    "company": "Deajhunna Fagan PVT LTD",
+    "url": "https://www.indeed.com/viewjob?jk=7a70c293fec487e2",
+    "recruiter": null,
+    "smtp_verified": true,
+    "us_score": -2,
+    "us_reasons": [
+      "free-webmail"
+    ]
+  },
+  "cbb1166a2ef8": {
+    "email": "careers@northramp.com",
+    "date": "2026-12-17T23:09:31.535803",
+    "last_contact": "2026-12-17T23:09:31.535803",
+    "job": "Java Developer C2C",
+    "company": "Northramp",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
+  },
+  "2a39c0b0ec15": {
+    "email": "jobs@freshdirect.com",
+    "date": "2026-12-17T23:09:33.200611",
+    "last_contact": "2026-12-17T23:09:33.200611",
+    "job": "Java Developer C2C",
+    "company": "FreshDirect",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
   }
 }
