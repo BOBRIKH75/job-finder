@@ -6,28 +6,6 @@
 "",
 "",
 "Continue Application",
-"Create alert"
-],
-"heads": [
-"Gen AI Software Engineer \u2013 Java Full Stack / LLM",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Gen AI Software Engineer \u2013 Java Full Stack / LLM"
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Gen AI Software Engineer \u2013 Java Full Sta",
-"ts": 1796704587
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
 "Create alert",
 "",
 "",
@@ -671,5 +649,33 @@
 "path": "https://www.dice.com/job-detail/ID",
 "title": "Senior Frontend Developer",
 "ts": 1797635912
+},
+{
+"btns": [
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Create alert",
+"",
+"",
+"Full Stack Java Developer",
+"",
+"",
+"Java Developer with React.js"
+],
+"heads": [
+"Lead Java Developer",
+"Dice Job Match Score\u2122",
+"Job Details",
+"Skills",
+"Summary",
+"Company Info"
+],
+"dialog": false,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "Lead Java Developer",
+"ts": 1797660977
 }
 ]
