@@ -6,34 +6,6 @@
 "",
 "",
 "Continue Application",
-"Create alert",
-"",
-"",
-"Staff Software Engineer, Full ",
-"",
-"",
-"Senior Software Engineer, Full"
-],
-"heads": [
-"Full Stack Developer (VESEE)",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Similar Jobs"
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Full Stack Developer (VESEE)",
-"ts": 1797008765
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
 "Create alert"
 ],
 "heads": [
@@ -680,5 +652,33 @@
 "path": "https://www.dice.com/job-detail/ID",
 "title": "Senior Frontend Developer",
 "ts": 1797725689
+},
+{
+"btns": [
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Create alert",
+"",
+"",
+"Senior Software Engineer - Jav",
+"",
+"",
+"Software Engineer Senior"
+],
+"heads": [
+"Senior Engineer",
+"Dice Job Match Score\u2122",
+"Job Details",
+"Skills",
+"Summary",
+"Similar Jobs"
+],
+"dialog": false,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "Senior Engineer",
+"ts": 1797765705
 }
 ]
