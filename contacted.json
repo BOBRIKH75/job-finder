@@ -290,7 +290,10 @@
     "us_score": -2,
     "us_reasons": [
       "free-webmail"
-    ]
+    ],
+    "last_contact": "2026-12-21T21:53:03.606247",
+    "followed_up": true,
+    "followup_date": "2026-12-21T21:53:03.606247"
   },
   "cbb1166a2ef8": {
     "email": "careers@northramp.com",
@@ -382,6 +385,34 @@
     "last_contact": "2026-12-20T18:11:25.185132",
     "job": "Java Developer C2C",
     "company": "Digital Links Inc",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
+  },
+  "95e4cd7ea801": {
+    "email": "jobs@saranshinc.com",
+    "date": "2026-12-21T21:59:15.117062",
+    "last_contact": "2026-12-21T21:59:15.117062",
+    "job": "Java Developer C2C",
+    "company": "Saransh Inc",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
+  },
+  "b46289b6247b": {
+    "email": "careers@unifocus.com",
+    "date": "2026-12-21T21:59:16.724230",
+    "last_contact": "2026-12-21T21:59:16.724230",
+    "job": "Java Developer C2C",
+    "company": "Unifocus",
     "recruiter": "Recruiting Team",
     "title": "Recruiter",
     "source": "smtp_verified",
