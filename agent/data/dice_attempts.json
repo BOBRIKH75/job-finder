@@ -1,89 +1,5 @@
 [
 {
-"jid": "a28be4bb-a889-4590-8293-60f89d83af1a",
-"title": "Java Spring Boot & IBM ACE Developer",
-"company": "VensIT Corp",
-"result": "email_confirmed",
-"ts": 1796666764.059075
-},
-{
-"jid": "56d82d4e-8f31-4722-806c-3ee7301ff5c7",
-"title": "IBM Ace Full Stack Developer (Java/Springboot) - W2",
-"company": "Blue Space Technologies",
-"result": "email_confirmed",
-"ts": 1796666801.369214
-},
-{
-"jid": "25a7d871-7199-42e3-a392-498379169934",
-"title": "Java Developer",
-"company": "IT America",
-"result": "email_confirmed",
-"ts": 1796666809.153793
-},
-{
-"jid": "bfd21786-0ae8-4f41-ae97-c37b6818ab80",
-"title": "IBM IIB -ACE Developer (100% Remote) EST/CST Only",
-"company": "AKAASA Technologies",
-"result": "email_confirmed",
-"ts": 1796666850.903664
-},
-{
-"jid": "bda1f93b-f447-4662-a350-18d897e80484",
-"title": "Core Java Software Engineer",
-"company": "Pyramid Technology Solutions, Inc.",
-"result": "email_confirmed",
-"ts": 1796666891.090282
-},
-{
-"jid": "64473b22-7f84-4193-8263-9e8c43e9bd71",
-"title": "Java Lead",
-"company": "AVSI Systems LLC",
-"result": "email_confirmed",
-"ts": 1796666932.171494
-},
-{
-"jid": "ddd8fe10-a5cb-414f-bed6-6d00bf365f08",
-"title": "Java Spring Boot Developer",
-"company": "Siri Infosolutions Inc",
-"result": "email_confirmed",
-"ts": 1796666969.925905
-},
-{
-"jid": "89d21b34-7733-442e-85fa-b92d505aec89",
-"title": "Java Developer with SAAS Exp",
-"company": "Visionary Innovative Technology Solutions",
-"result": "email_confirmed",
-"ts": 1796667010.5628312
-},
-{
-"jid": "f8e23e3c-60e9-413b-b354-8fbbd7a08266",
-"title": "Java Developer - Healthcare Exp",
-"company": "Lorven Technologies, Inc.",
-"result": "email_confirmed",
-"ts": 1796667050.7698119
-},
-{
-"jid": "21baf0d3-2de7-425d-94da-84892b827e17",
-"title": "Java Developer with AWS Exp.",
-"company": "Infosat IT Services LLC",
-"result": "email_confirmed",
-"ts": 1796667108.7360158
-},
-{
-"jid": "be7229dd-3d74-4dd4-917c-defb3954ba95",
-"title": "Java FullStack Developer / Lead",
-"company": "Lorven Technologies, Inc.",
-"result": "already_applied",
-"ts": 1796667119.21087
-},
-{
-"jid": "8efe3a05-e95c-4c4c-ae26-d187581c8a1c",
-"title": "Java w/Documentum exp. in Central NJ",
-"company": "Super Technology Solutions, Inc.",
-"result": "email_confirmed",
-"ts": 1796667157.279853
-},
-{
 "jid": "29db3771-7b2d-4fb5-8bf3-642db71a9d10",
 "title": "Full-Stack Java Developer (Agentic AI)-W2 only",
 "company": "Analytics Solutions",
@@ -4329,7 +4245,7 @@
 "jid": "b307be67-7279-41db-beaf-ba870b16011c",
 "title": "Jr./Sr. Java Developer (Ramp-up)",
 "company": "Vish Consulting Services, Inc.",
-"result": "submitted",
+"result": "email_confirmed",
 "ts": 1797870690.562565
 },
 {
@@ -4338,5 +4254,68 @@
 "company": "TechniPros, LLC",
 "result": "already_applied",
 "ts": 1797870703.956287
+},
+{
+"jid": "1cbc4bea-c2b4-4c00-beca-74bb42057c31",
+"title": "Java Full Stack Developer",
+"company": "TeckLeap LLC",
+"result": "email_confirmed",
+"ts": 1797877902.3390772
+},
+{
+"jid": "c6d1ba0f-db10-433d-b775-07f983bd5f66",
+"title": "Java Developer",
+"company": "TechSpace Solutions Inc.",
+"result": "already_applied",
+"ts": 1797877909.749519
+},
+{
+"jid": "31e4c90d-3a50-43ea-9ead-2564ef9899af",
+"title": "Senior Engineer",
+"company": "Compest Solutions Inc",
+"result": "email_confirmed",
+"ts": 1797877949.981306
+},
+{
+"jid": "d34c5977-19bc-4be5-9ee5-a2e2a9a43cfb",
+"title": "Sr. Java & AWS Cloud Migration Engineer",
+"company": "Lumen Solutions Group Inc.",
+"result": "email_confirmed",
+"ts": 1797877982.59977
+},
+{
+"jid": "4e67a3dc-ad8a-4881-aa8c-cc32cf1cb36f",
+"title": "Lead Full Stack Java Developer",
+"company": "KnackHook, LLC",
+"result": "email_confirmed",
+"ts": 1797878020.187158
+},
+{
+"jid": "b515716a-5b40-4cc1-b73f-ebe65f097b1c",
+"title": "Java Software Engineer 3",
+"company": "Prudent Technologies and Consulting",
+"result": "email_confirmed",
+"ts": 1797878066.556331
+},
+{
+"jid": "7ce9e3e5-2e07-4c59-a620-ec64a919a45c",
+"title": "Full Stack Engineer MA NJ W2 Only",
+"company": "Yoh - A Day & Zimmerman Company",
+"result": "already_applied",
+"ts": 1797878086.652823
+},
+{
+"jid": "5571ef82-932b-4d73-b4e9-add40028d6b6",
+"title": "Senior Engineer II (E6145)",
+"company": "IEEE",
+"result": "email_confirmed",
+"ts": 1797878205.3088598
+},
+{
+"jid": "759c1ed0-aaae-4dc1-b1c1-dc99042d509b",
+"title": "Applied AI Lead Engineer for Banking Technology",
+"company": "Citi",
+"result": "email_confirmed",
+"ts": 1797878241.8575292
 }
 ]
