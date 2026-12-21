@@ -9,34 +9,6 @@
 "Create alert",
 "",
 "",
-"Software Engineering Manager -",
-"",
-"",
-"Senior Full Stack With AI (Pos"
-],
-"heads": [
-"Java Agentic Engineer",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Similar Jobs"
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Java Agentic Engineer",
-"ts": 1797548098
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
-"Create alert",
-"",
-"",
 "Java - in-person client interv",
 "",
 "",
@@ -680,5 +652,31 @@
 "path": "https://www.dice.com/job-detail/ID",
 "title": "Senior Frontend Developer",
 "ts": 1797813098
+},
+{
+"btns": [
+"Accept All",
+"Reject Non-Essential",
+"Manage Settings",
+"Close",
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Create alert"
+],
+"heads": [
+"Select language                                   ",
+"Select language                                   ",
+"Select language",
+"Select language",
+"",
+""
+],
+"dialog": true,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "Java AI Developer",
+"ts": 1797879669
 }
 ]
