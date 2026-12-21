@@ -6,34 +6,6 @@
 "",
 "",
 "Continue Application",
-"Create alert",
-"",
-"",
-"Java - in-person client interv",
-"",
-"",
-"Senior Frontend Engineer - Ang"
-],
-"heads": [
-"Senior Engineer",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Similar Jobs"
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Senior Engineer",
-"ts": 1797582152
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
 "Show more",
 "Create alert",
 "",
@@ -678,5 +650,31 @@
 "path": "https://www.dice.com/job-detail/ID",
 "title": "Java AI Developer",
 "ts": 1797879669
+},
+{
+"btns": [
+"Accept All",
+"Reject Non-Essential",
+"Manage Settings",
+"Close",
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Create alert"
+],
+"heads": [
+"Select language                                   ",
+"Select language                                   ",
+"Select language",
+"Select language",
+"",
+""
+],
+"dialog": true,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "Full Stack Solution Developer/ Lead Deve",
+"ts": 1797887092
 }
 ]
