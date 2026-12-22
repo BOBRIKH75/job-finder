@@ -6,62 +6,6 @@
 "",
 "",
 "Continue Application",
-"Show more",
-"Create alert",
-"",
-"",
-"Sr. Software Engineer, Custome",
-"",
-""
-],
-"heads": [
-"Sr. Java Full Stack Tech Lead (Java / Spring Boot ",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Sr. Java Full Stack Tech Lead (Java / Spring Boot "
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Sr. Java Full Stack Tech Lead (Java / Sp",
-"ts": 1797608955
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
-"Create alert",
-"",
-"",
-"QA Automation Engineer II",
-"",
-"",
-"Test Engineer III"
-],
-"heads": [
-"Senior QA Automation Engineer",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Similar Jobs"
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Senior QA Automation Engineer",
-"ts": 1797609209
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
 "Create alert",
 "",
 "",
@@ -676,5 +620,59 @@
 "path": "https://www.dice.com/job-detail/ID",
 "title": "Full Stack Solution Developer/ Lead Deve",
 "ts": 1797887092
+},
+{
+"btns": [
+"Accept All",
+"Reject Non-Essential",
+"Manage Settings",
+"Close",
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Create alert"
+],
+"heads": [
+"Select language                                   ",
+"Select language                                   ",
+"Select language",
+"Select language",
+"",
+""
+],
+"dialog": true,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "Java AI Developer",
+"ts": 1797969810
+},
+{
+"btns": [
+"Accept All",
+"Reject Non-Essential",
+"Manage Settings",
+"Close",
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Create alert",
+"",
+""
+],
+"heads": [
+"Select language                                   ",
+"Select language                                   ",
+"Select language",
+"Select language",
+"",
+""
+],
+"dialog": true,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "Java Snowflake Lead",
+"ts": 1797969931
 }
 ]
