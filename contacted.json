@@ -95,5 +95,59 @@
     "replied": false,
     "bounced": true,
     "re_engage_count": 0
+  },
+  "66c6399502a9": {
+    "email": "harry@bvteck.com",
+    "date": "2026-12-23T19:46:01.616492",
+    "job": "Blockchain Developer",
+    "company": "BV Teck",
+    "url": "https://www.indeed.com/viewjob?jk=93a6d0a5c17993da",
+    "recruiter": "Vision Technologies",
+    "smtp_verified": true,
+    "us_score": 1,
+    "us_reasons": [
+      "corp-domain"
+    ]
+  },
+  "35369cb3b55f": {
+    "email": "brad.toothman@agiloft.com",
+    "date": "2026-12-23T19:46:04.485129",
+    "job": "Staff Software Engineer - Backend",
+    "company": "Agiloft",
+    "url": "https://www.indeed.com/viewjob?jk=50b928563858406d",
+    "recruiter": "Brad Toothman",
+    "smtp_verified": true,
+    "us_score": 1,
+    "us_reasons": [
+      "corp-domain"
+    ]
+  },
+  "222039d2cb78": {
+    "email": "careers@epitec.com",
+    "date": "2026-12-23T19:55:44.023857",
+    "last_contact": "2026-12-23T19:55:44.023857",
+    "job": "Java Developer C2C",
+    "company": "EPITEC",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
+  },
+  "a923970ab399": {
+    "email": "info@prominent.com",
+    "date": "2026-12-23T19:55:46.906259",
+    "last_contact": "2026-12-23T19:55:46.906259",
+    "job": "Java Developer C2C",
+    "company": "Prominent",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
   }
 }
