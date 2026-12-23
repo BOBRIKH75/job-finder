@@ -9,34 +9,6 @@
 "Create alert",
 "",
 "",
-"Full Stack Java Developer",
-"",
-"",
-"Java Developer with React.js"
-],
-"heads": [
-"Lead Java Developer",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Company Info"
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Lead Java Developer",
-"ts": 1797660977
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
-"Create alert",
-"",
-"",
 "Senior Frontend Engineer - Ang",
 "",
 "",
@@ -676,5 +648,30 @@
 "path": "https://www.dice.com/job-detail/ID",
 "title": "Java Snowflake Lead",
 "ts": 1798058893
+},
+{
+"btns": [
+"Accept All",
+"Reject Non-Essential",
+"Manage Settings",
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Create alert"
+],
+"heads": [
+"Select language                                   ",
+"Select language                                   ",
+"Select language",
+"Select language",
+"",
+""
+],
+"dialog": true,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "Full Stack Solution Developer/ Lead Deve",
+"ts": 1798065801
 }
 ]
