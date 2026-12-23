@@ -9,34 +9,6 @@
 "Create alert",
 "",
 "",
-"Role: Full Stack Solution Arch",
-"",
-"",
-"Java Full Stack Developer (Jav"
-],
-"heads": [
-"Lead Full Stack Developer",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Company Info"
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Lead Full Stack Developer",
-"ts": 1797613035
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
-"Create alert",
-"",
-"",
 "Specialist - Software Engineer",
 "",
 "",
@@ -675,5 +647,33 @@
 "path": "https://www.dice.com/job-detail/ID",
 "title": "Sr Full-Stack Engineer (AI)",
 "ts": 1798045062
+},
+{
+"btns": [
+"Accept All",
+"Reject Non-Essential",
+"Manage Settings",
+"Close",
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Create alert",
+"",
+""
+],
+"heads": [
+"Select language                                   ",
+"Select language                                   ",
+"Select language",
+"Select language",
+"",
+""
+],
+"dialog": true,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "DevSecOps Engineer",
+"ts": 1798052374
 }
 ]
