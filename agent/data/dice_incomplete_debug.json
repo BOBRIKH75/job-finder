@@ -6,34 +6,6 @@
 "",
 "",
 "Continue Application",
-"Create alert",
-"",
-"",
-"Senior Frontend Engineer - Ang",
-"",
-"",
-"Full Stack Engineer"
-],
-"heads": [
-"Senior Engineer",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Similar Jobs"
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Senior Engineer",
-"ts": 1797675199
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
 "Show more",
 "Create alert",
 "",
@@ -673,5 +645,33 @@
 "path": "https://www.dice.com/job-detail/ID",
 "title": "Full Stack Solution Developer/ Lead Deve",
 "ts": 1798065801
+},
+{
+"btns": [
+"Accept All",
+"Reject Non-Essential",
+"Manage Settings",
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Create alert",
+"",
+"",
+"Senior Backend (Java with Spri"
+],
+"heads": [
+"Select language                                   ",
+"Select language                                   ",
+"Select language",
+"Select language",
+"",
+""
+],
+"dialog": true,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "Sr Full-Stack Engineer (AI)",
+"ts": 1798134579
 }
 ]
