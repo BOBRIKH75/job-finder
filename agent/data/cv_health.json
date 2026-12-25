@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:28:44.683194+00:00",
+  "generated_at": "2026-12-25T17:38:49.159013+00:00",
   "runner": {
     "status": "online",
     "busy": false,
@@ -48,10 +48,9 @@
     "expiry_dice",
     "zero_linkedin"
   ],
-  "alerts_sent": [
-    "expiry_indeed"
-  ],
+  "alerts_sent": [],
   "alerts_suppressed": [
+    "expiry_indeed",
     "zero_indeed",
     "expiry_dice",
     "zero_linkedin"
