@@ -9,34 +9,6 @@
 "Create alert",
 "",
 "",
-"Lead Java Developer",
-"",
-"",
-"Java Developer with React.js"
-],
-"heads": [
-"Full Stack Java Developer",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Company Info"
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Full Stack Java Developer",
-"ts": 1797700811
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
-"Create alert",
-"",
-"",
 "Role: Full Stack Solution Arch",
 "",
 "",
@@ -673,5 +645,33 @@
 "path": "https://www.dice.com/job-detail/ID",
 "title": "Java Snowflake Lead",
 "ts": 1798149218
+},
+{
+"btns": [
+"Accept All",
+"Reject Non-Essential",
+"Manage Settings",
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Create alert",
+"",
+"",
+"Senior Backend (Java with Spri"
+],
+"heads": [
+"Select language                                   ",
+"Select language                                   ",
+"Select language",
+"Select language",
+"",
+""
+],
+"dialog": true,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "Sr Full-Stack Engineer (AI)",
+"ts": 1798223956
 }
 ]
