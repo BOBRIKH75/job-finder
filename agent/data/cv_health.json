@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-25T23:53:55.688063+00:00",
+  "generated_at": "2026-12-26T00:54:58.336724+00:00",
   "runner": {
     "status": "online",
-    "busy": true,
+    "busy": false,
     "offline_hours": 0
   },
   "platforms": {
     "indeed": {
-      "last_success": "2026-12-25T23:44:51Z",
-      "last_run": "2026-12-25T23:44:51Z",
+      "last_success": "2026-12-26T00:48:29Z",
+      "last_run": "2026-12-26T00:48:29Z",
       "last_conclusion": "success",
       "expiry_detected": true,
       "confirmed_24h": 0,
       "confirmed_7d": 10
     },
     "dice": {
-      "last_success": "2026-12-25T22:07:00Z",
-      "last_run": "2026-12-25T22:07:00Z",
+      "last_success": "2026-12-26T00:06:06Z",
+      "last_run": "2026-12-26T00:06:06Z",
       "last_conclusion": "success",
       "expiry_detected": true,
       "confirmed_24h": 3,
@@ -28,7 +28,7 @@
       "last_conclusion": "success",
       "expiry_detected": false,
       "confirmed_24h": 17,
-      "confirmed_7d": 126
+      "confirmed_7d": 125
     },
     "linkedin": {
       "last_success": "2026-12-25T21:10:10Z",
@@ -41,7 +41,7 @@
   },
   "gmail_ok": true,
   "total_confirmed_24h": 20,
-  "total_confirmed_7d": 250,
+  "total_confirmed_7d": 249,
   "problems": [
     "expiry_indeed",
     "zero_indeed",
