@@ -9,34 +9,6 @@
 "Create alert",
 "",
 "",
-"Role: Full Stack Solution Arch",
-"",
-"",
-"Java Full Stack Developer (Jav"
-],
-"heads": [
-"Lead Full Stack Developer",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Company Info"
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Lead Full Stack Developer",
-"ts": 1797700940
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
-"Create alert",
-"",
-"",
 "Java Developer"
 ],
 "heads": [
@@ -673,5 +645,33 @@
 "path": "https://www.dice.com/job-detail/ID",
 "title": "Sr Full-Stack Engineer (AI)",
 "ts": 1798223956
+},
+{
+"btns": [
+"Accept All",
+"Reject Non-Essential",
+"Manage Settings",
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Create alert",
+"",
+"",
+"Senior SharePoint Developer"
+],
+"heads": [
+"Select language                                   ",
+"Select language                                   ",
+"Select language",
+"Select language",
+"",
+""
+],
+"dialog": true,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "Full-Stack Java Developer",
+"ts": 1798332398
 }
 ]
