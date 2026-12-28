@@ -10,7 +10,10 @@
     "us_score": 1,
     "us_reasons": [
       "corp-domain"
-    ]
+    ],
+    "last_contact": "2026-12-28T23:34:41.239198",
+    "followed_up": true,
+    "followup_date": "2026-12-28T23:34:41.239198"
   },
   "013e86d4a3a5": {
     "email": "hr@qualis1inc.com",
@@ -51,7 +54,10 @@
     "us_score": 1,
     "us_reasons": [
       "corp-domain"
-    ]
+    ],
+    "last_contact": "2026-12-28T23:34:41.239198",
+    "followed_up": true,
+    "followup_date": "2026-12-28T23:34:41.239198"
   },
   "6c9d59893dee": {
     "email": "askhr.us@fiserv.com",
@@ -64,7 +70,10 @@
     "us_score": 1,
     "us_reasons": [
       "corp-domain"
-    ]
+    ],
+    "last_contact": "2026-12-28T23:34:41.239198",
+    "followed_up": true,
+    "followup_date": "2026-12-28T23:34:41.239198"
   },
   "22ac3e59bf6b": {
     "email": "hr@matlensilver.com",
@@ -240,6 +249,34 @@
     "last_contact": "2026-12-27T23:19:35.757877",
     "job": "Java Developer C2C",
     "company": "Aquent",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
+  },
+  "9a1c7a134c6b": {
+    "email": "hr@prosum.com",
+    "date": "2026-12-28T23:46:48.111215",
+    "last_contact": "2026-12-28T23:46:48.111215",
+    "job": "Java Developer C2C",
+    "company": "Prosum",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
+  },
+  "c85338b2aa4d": {
+    "email": "careers@virtusa.com",
+    "date": "2026-12-28T23:46:49.604185",
+    "last_contact": "2026-12-28T23:46:49.604185",
+    "job": "Java Developer C2C",
+    "company": "Virtusa",
     "recruiter": "Recruiting Team",
     "title": "Recruiter",
     "source": "smtp_verified",
