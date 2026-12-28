@@ -22,8 +22,11 @@ _CONFIRM_PATTERNS = (
     re.compile(r"your application (?:to|for|at|with)\s+(.*)", re.I),
     re.compile(r"we(?:'ve| have)? received your application(?: (?:to|for|at|with))?\s*(.*)", re.I),
     re.compile(r"application (?:received|submitted)[:\-–]?\s*(.*)", re.I),
+    # "We've received your Software Engineer, Backend application for Tails"
+    re.compile(r"we(?:'ve| have)? received your .{1,80}? application(?: (?:to|for|at|with))?\s*(.*)", re.I),
 )
-_SUBJECT_SEARCHES = ("thank you for applying", "thanks for applying", "thank you for your application")
+_SUBJECT_SEARCHES = ("thank you for applying", "thanks for applying", "thank you for your application",
+                     "received your")
 _OTHER_PLATFORM_FROM = re.compile(r"indeed\.com|linkedin\.com|dice\.com", re.I)
 _NOT_CONFIRM = re.compile(r"security code|verify|verification|unfortunately|not moving|update on your|"
                           r"interview|invitation|job alert|reset", re.I)

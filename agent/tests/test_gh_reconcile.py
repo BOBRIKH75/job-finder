@@ -49,3 +49,7 @@ def test_company_confirmed_count_window_and_company():
     assert company_confirmed_count("chime", conf, now, 30) == 2
     assert company_confirmed_count("canonical", conf, now, 30) == 1
     assert company_confirmed_count("lyft", conf, now, 30) == 0
+
+
+def test_parse_received_your_role_application():
+    assert parse_confirmation_subject("We've received your Software Engineer, Backend application for Tails") == "Tails"
