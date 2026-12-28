@@ -197,6 +197,11 @@ def main():
     _now = _dt.utcnow()
     _gh_applied = _load_gh_applied()
     _run_seen = set()   # same-run duplicate guard
+    try:
+        from src.gh_reconcile import load_confirmed, company_confirmed_count
+        _gmail_hist = load_confirmed()   # employer confirmation emails recorded by earlier runs
+    except Exception:
+        _gmail_hist, company_confirmed_count = [], None
     print(f"🗂️  {len(_gh_applied)} Greenhouse roles in dedup (window={GH_DEDUP_DAYS}d — older become eligible again)")
 
     greenhouse_companies = companies.get('greenhouse', [])
@@ -291,6 +296,7 @@ def main():
     company_failures: dict = {}
     browser_queue: list = []
     _unconfirmed: list = []   # submitted-but-no-thank-you-page; resolved via Gmail
+    _run_start = _dt.utcnow()   # only emails received after this can confirm this run's attempts
     _api_dead = 0
 
     companies_file = 'agent/data/companies.json'
@@ -335,7 +341,11 @@ def main():
                 or application_exists(db, url):   # URL-only = exact same posting
             skipped += 1
             continue
-        if _company_applied_count(_gh_applied, company_name, _now) >= GH_COMPANY_CAP:
+        # Cap by employer emails too: submits whose success the bot missed were never recorded,
+        # so the same 3 roles were re-sent every run (109 of ~125 weekly confirmations).
+        if _company_applied_count(_gh_applied, company_name, _now) >= GH_COMPANY_CAP \
+                or (company_confirmed_count and
+                    company_confirmed_count(company_name, _gmail_hist, _now, GH_DEDUP_DAYS) >= GH_COMPANY_CAP):
             skipped += 1
             continue   # per-company cap: a few strong applications beat 50 to one employer
 
@@ -554,9 +564,9 @@ def main():
             for res in (browser_results or []):
                 if res.get('url') in submitted_urls:
                     continue
-                _errs = ' '.join(str(a.get('error', '')) for a in res.get('attempts', []))
-                if ('url_changed_no_confirmation' in _errs or 'No success signal' in _errs
-                        or 'no_confirmation_after_code' in _errs):
+                # Any attempt can have landed (Canonical reported "form errors" and still sent a
+                # confirmation), so Gmail decides for every failed attempt, not a fixed error list.
+                if res.get('attempts'):
                     _unconfirmed.append(res)
             print(f"  🌐 Browser results: {browser_applied} submitted")
 
@@ -587,7 +597,7 @@ def main():
 
     # ── Gmail reconciliation: ground truth for what REALLY landed ────────────
     try:
-        from src.gh_reconcile import reconcile, fetch_confirmations, confirmed_for
+        from src.gh_reconcile import reconcile, fetch_confirmations, confirmed_since
         if applied or _unconfirmed:
             time.sleep(int(os.environ.get('GH_RECONCILE_WAIT', '60')))   # let emails arrive
         _new, _tot = reconcile(days=2)
@@ -595,7 +605,7 @@ def main():
         _confs = fetch_confirmations(days=1) if _unconfirmed else []
         _rescued = 0
         for res in _unconfirmed:
-            if confirmed_for(res.get('company', ''), _confs):
+            if confirmed_since(res.get('company', ''), _confs, _run_start):
                 _record_applied(db, res.get('company', ''), res.get('title', ''), res['url'])
                 _rescued += 1
                 print(f"  📬 Gmail-confirmed (no thank-you page): {res.get('title','')[:40]} @ {res.get('company','')}")

@@ -11,7 +11,7 @@ import imaplib
 import json
 import os
 import re
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from email.header import decode_header
 from email.utils import parsedate_to_datetime
 
@@ -23,6 +23,8 @@ _CONFIRM_PATTERNS = (
     re.compile(r"we(?:'ve| have)? received your application(?: (?:to|for|at|with))?\s*(.*)", re.I),
     re.compile(r"application (?:received|submitted)[:\-–]?\s*(.*)", re.I),
 )
+_SUBJECT_SEARCHES = ("thank you for applying", "thanks for applying", "thank you for your application")
+_OTHER_PLATFORM_FROM = re.compile(r"indeed\.com|linkedin\.com|dice\.com", re.I)
 _NOT_CONFIRM = re.compile(r"security code|verify|verification|unfortunately|not moving|update on your|"
                           r"interview|invitation|job alert|reset", re.I)
 
@@ -66,14 +68,24 @@ def fetch_confirmations(days=2):
         M.login(user, pw)
         M.select('"[Gmail]/All Mail"', readonly=True)
         since = (datetime.now() - timedelta(days=days)).strftime("%d-%b-%Y")
-        for frm in ("greenhouse", "ashbyhq", "lever", "workable"):
-            typ, data = M.search(None, f'(SINCE {since} FROM "{frm}")')
+        queries = [f'(SINCE {since} FROM "{frm}")' for frm in ("greenhouse", "ashbyhq", "lever", "workable")]
+        # Companies such as Chime send the confirmation from their own domain, so a sender-only
+        # search never saw them. Search by subject too; Indeed/LinkedIn/Dice have their own checks.
+        queries += [f'(SINCE {since} SUBJECT "{s}")' for s in _SUBJECT_SEARCHES]
+        seen_ids = set()
+        for q in queries:
+            typ, data = M.search(None, q)
             for i in (data[0].split() if typ == "OK" and data and data[0] else []):
-                t, md = M.fetch(i, "(BODY.PEEK[HEADER.FIELDS (SUBJECT DATE)])")
+                if i in seen_ids:
+                    continue
+                seen_ids.add(i)
+                t, md = M.fetch(i, "(BODY.PEEK[HEADER.FIELDS (FROM SUBJECT DATE)])")
                 if t != "OK":
                     continue
                 m = email.message_from_string(md[0][1].decode("utf-8", "ignore"))
                 subj = _decode(m.get("Subject"))
+                if _OTHER_PLATFORM_FROM.search(_decode(m.get("From"))):
+                    continue
                 what = parse_confirmation_subject(subj)
                 if what is None:
                     continue
@@ -112,3 +124,34 @@ def confirmed_for(company, confirmations):
         return False
     return any(key in re.sub(r"[^a-z0-9]", "", (c.get("what", "") + c.get("subject", "")).lower())
                for c in confirmations)
+
+
+def _parse_when(value):
+    try:
+        when = datetime.fromisoformat(str(value))
+    except Exception:
+        return None
+    return when.astimezone(timezone.utc).replace(tzinfo=None) if when.tzinfo else when
+
+
+def confirmed_since(company, confirmations, since):
+    """Like confirmed_for, but only confirmations received at/after `since` (naive UTC).
+    A stale email from an earlier run must not mark a new failed attempt as landed."""
+    recent = []
+    for c in confirmations:
+        when = _parse_when(c.get("date"))
+        if when is not None and when >= since:
+            recent.append(c)
+    return confirmed_for(company, recent)
+
+
+def company_confirmed_count(company, confirmations, now, days):
+    """Number of confirmation emails for `company` in the last `days` days (ground truth for the
+    per-company cap, which only counted bot-recorded submits and so never fired)."""
+    cutoff = now - timedelta(days=days)
+    n = 0
+    for c in confirmations:
+        when = _parse_when(c.get("date"))
+        if when is not None and when >= cutoff and confirmed_for(company, [c]):
+            n += 1
+    return n
