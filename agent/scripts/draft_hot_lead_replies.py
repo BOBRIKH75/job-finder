@@ -126,6 +126,31 @@ def draft_for(lead):
     return re_subj, body
 
 
+def _norm_subject(subject):
+    return re.sub(r"\s+", " ", re.sub(r"^(re|fwd?):\s*", "", (subject or "").strip(), flags=re.I)).lower()
+
+
+def has_draft(imap, to_addr, subject):
+    """True if Gmail Drafts already holds a draft to this address with this subject.
+    Without this check the daily run added one more identical draft per day (8 for one Chime
+    interview reminder, 922 drafts in total) while the recruiter never got an answer."""
+    try:
+        imap.select('"[Gmail]/Drafts"', readonly=True)
+        typ, data = imap.search(None, f'(TO "{to_addr}")')
+        wanted = _norm_subject(subject)
+        for num in (data[0].split() if typ == "OK" and data and data[0] else []):
+            t, md = imap.fetch(num, "(BODY.PEEK[HEADER.FIELDS (SUBJECT)])")
+            if t != "OK" or not md or not md[0]:
+                continue
+            raw = md[0][1].decode("utf-8", "ignore")
+            m = re.search(r"(?im)^subject:\s*(.*(?:\r?\n[ \t].*)*)", raw)
+            if m and _norm_subject(re.sub(r"\s*\r?\n\s*", " ", m.group(1))) == wanted:
+                return True
+    except Exception as e:
+        print(f"    draft check failed: {str(e)[:60]}")
+    return False
+
+
 def save_draft(imap, to_addr, subject, body):
     """APPEND an RFC822 message to the Gmail Drafts folder (not sent)."""
     msg = MIMEText(body, "plain")
@@ -186,6 +211,9 @@ def main():
           f"(saved to Gmail Drafts — NOTHING sent)\n")
     for addr, lead in by_sender.items():
         subject, body = draft_for(lead)
+        if has_draft(M, addr, subject):
+            print(f"  ⏭ draft already exists → {addr} (not adding another)")
+            continue
         if save_draft(M, addr, subject, body):
             made += 1
             tag = lead["kind"]

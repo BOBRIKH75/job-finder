@@ -31,6 +31,19 @@ SHOT_DIR = Path(__file__).parent / "agent" / "screenshots"
 PROFILE_DIR = Path(os.environ.get("LINKEDIN_PROFILE_DIR", str(Path.home() / ".job-finder" / "linkedin-chrome-profile")))
 
 MAX_FAIL_STREAK = 4
+MAX_JOB_FAILURES = 2   # a job that failed this many times is parked (it was retried every run before)
+
+
+def job_exhausted(applied: dict, job_id: str, limit: int = MAX_JOB_FAILURES) -> bool:
+    """True when this job already failed `limit` times in earlier runs/keywords."""
+    return int(applied.get("failed_ids", {}).get(job_id, 0)) >= limit
+
+
+def record_job_failure(applied: dict, job_id: str) -> int:
+    """Count one failure for the job and return the new count."""
+    counts = applied.setdefault("failed_ids", {})
+    counts[job_id] = int(counts.get(job_id, 0)) + 1
+    return counts[job_id]
 DIALOG_SELECTORS = [
     "[role='dialog']", ".jobs-easy-apply-modal", ".artdeco-modal", "[data-test-modal]",
     "[aria-modal='true']", "[data-sdui-screen*='Apply' i]", "[componentkey*='apply' i]",
@@ -555,8 +568,17 @@ def applied_badge(page) -> bool:
         return False
 
 
+def dialog_signature(dialog) -> str:
+    """Cheap fingerprint of the visible dialog text, to tell whether 'Next' moved the form on."""
+    try:
+        return (dialog.inner_text(timeout=1500) or "").strip()
+    except Exception:
+        return ""
+
+
 def run_dialog(page, prof) -> str:
     """Returns 'sent' | 'submitted_unconfirmed' | 'skip' (unanswerable, not a failure) | 'fail'."""
+    stalled = 0
     for step in range(9):
         time.sleep(random.uniform(1.5, 2.5))
         dialog = find_dialog(page)
@@ -595,8 +617,20 @@ def run_dialog(page, prof) -> str:
             diagnostics(page, f"stuck{step}")
             return "fail"
         log(f"      ➡ step {step}: click '{(nxt.inner_text(timeout=1500) or '').strip()[:25]}'")
+        before = dialog_signature(dialog)
         nxt.click(timeout=8000)
         time.sleep(1.5)
+        after_dialog = find_dialog(page)
+        if after_dialog is not None and dialog_signature(after_dialog) == before:
+            stalled += 1
+            if stalled >= 2:
+                # Same form after two 'Next' clicks (e.g. an open "Add work experience" sub-form):
+                # this job needs data we do not have. Park it instead of failing 9 more steps.
+                log("      ⏭ dialog did not advance after Next (needs info we do not have) — parking job")
+                dialog_debug(after_dialog, f"stalled{step}")
+                return "skip"
+        else:
+            stalled = 0
         err = dialog.locator("[role='alert'], .artdeco-inline-feedback--error, [data-test-form-element-error-messages]")
         try:
             if err.count() and any(e.is_visible() for e in [err.nth(k) for k in range(min(err.count(), 5))]):
@@ -657,6 +691,7 @@ def main():
         from playwright.sync_api import sync_playwright
 
     count, fails = 0, 0
+    tried_this_run: set = set()
     deadline = time.time() + int(os.environ.get("LINKEDIN_TIME_BUDGET_S", "2100"))  # < 45-min job timeout
     with sync_playwright() as pw:
         ctx, page = launch(pw, cookies)
@@ -698,8 +733,10 @@ def main():
                             log("    🛑 4 failures in a row — stopping (account safety)")
                         break
                     if job_id in applied["applied_ids"] or job_id in applied.get("skipped_ids", []) \
-                            or job_id in applied.get("unconfirmed_ids", []) or job_id in on_list:
+                            or job_id in applied.get("unconfirmed_ids", []) or job_id in on_list \
+                            or job_exhausted(applied, job_id) or job_id in tried_this_run:
                         continue
+                    tried_this_run.add(job_id)
                     try:
                         page.goto(f"https://www.linkedin.com/jobs/view/{job_id}/", wait_until="domcontentloaded", timeout=60000)
                         time.sleep(random.uniform(4, 7))
@@ -715,6 +752,8 @@ def main():
                             continue
                         if not open_easy_apply(page, job_id):
                             fails += 1
+                            record_job_failure(applied, job_id)
+                            base.save_applied(applied)
                             continue
                         if restricted(page):
                             return
@@ -740,6 +779,7 @@ def main():
                                 log("    ⏳ Submit clicked; not yet on Applied list — will re-check next run")
                         else:
                             fails += 1
+                            record_job_failure(applied, job_id)
                             log("    ⚠ Could not complete application")
                         dismiss(page)
                         for p in list(ctx.pages)[1:]:
@@ -753,7 +793,14 @@ def main():
                         else:
                             base.human_delay()
                     except Exception as exc:
+                        if type(exc).__name__ == "TargetClosedError":
+                            # Browser/context is gone: every next job would fail the same way and
+                            # be blamed for it. Stop cleanly; the job itself is not at fault.
+                            log("    🛑 browser closed unexpectedly — stopping run (job not marked failed)")
+                            base.save_applied(applied)
+                            return
                         fails += 1
+                        record_job_failure(applied, job_id)
                         log(f"    ⚠ Error on job: {type(exc).__name__}: {str(exc)[:80]}")
         finally:
             try:
