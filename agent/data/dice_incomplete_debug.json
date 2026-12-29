@@ -9,62 +9,6 @@
 "Create alert",
 "",
 "",
-"QA Automation Engineer II",
-"",
-"",
-"Senior Software Engineer in Te"
-],
-"heads": [
-"Senior QA Automation Engineer",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Similar Jobs"
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Senior QA Automation Engineer",
-"ts": 1797701137
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
-"Create alert",
-"",
-"",
-"Lead Java Developer",
-"",
-"",
-"Full Stack Java Developer"
-],
-"heads": [
-"Java Developer with React.js",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Job Description"
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Java Developer with React.js",
-"ts": 1797709290
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
-"Create alert",
-"",
-"",
 "Senior Backend Engineer"
 ],
 "heads": [
@@ -676,5 +620,61 @@
 "path": "https://www.dice.com/job-detail/ID",
 "title": "Full Stack Engineer",
 "ts": 1798558611
+},
+{
+"btns": [
+"Accept All",
+"Reject Non-Essential",
+"Manage Settings",
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Create alert",
+"",
+"",
+"Senior Java Developer"
+],
+"heads": [
+"Select language                                   ",
+"Select language                                   ",
+"Select language",
+"Select language",
+"",
+""
+],
+"dialog": true,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "Senior Java Developer (Angular, Power BI",
+"ts": 1798565935
+},
+{
+"btns": [
+"Accept All",
+"Reject Non-Essential",
+"Manage Settings",
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Create alert",
+"",
+"",
+"Senior SharePoint Developer"
+],
+"heads": [
+"Select language                                   ",
+"Select language                                   ",
+"Select language",
+"Select language",
+"",
+""
+],
+"dialog": true,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "Full-Stack Java Developer",
+"ts": 1798566005
 }
 ]
