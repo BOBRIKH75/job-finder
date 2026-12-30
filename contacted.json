@@ -694,8 +694,7 @@
     "company": "Matlen Silver",
     "url": "https://www.linkedin.com/jobs/view/4504221488",
     "recruiter": "Bernadette Desilver",
-    "source": "hunter.io",
-    "bounced": true
+    "source": "hunter.io"
   },
   "aa975739051a": {
     "email": "jfrisby@matlensilver.com",
@@ -1100,8 +1099,7 @@
     "company": "TechClub Inc",
     "url": "https://www.linkedin.com/jobs/view/4507098109",
     "recruiter": "None None",
-    "source": "hunter.io",
-    "bounced": true
+    "source": "hunter.io"
   },
   "16b127483598": {
     "email": "leslie.lemons@artech.com",
@@ -1337,5 +1335,61 @@
     "url": "https://www.linkedin.com/jobs/view/4505515888",
     "recruiter": "Shiv Prasad",
     "source": "hunter.io"
+  },
+  "9f5597f0bf3e": {
+    "email": "careers@idexcel.com",
+    "date": "2026-12-30T01:10:15.586421",
+    "last_contact": "2026-12-30T01:10:15.586421",
+    "job": "Java Developer C2C",
+    "company": "Idexcel",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
+  },
+  "9cb4f0bc9203": {
+    "email": "jobs@roberthalf.com",
+    "date": "2026-12-30T01:10:18.401703",
+    "last_contact": "2026-12-30T01:10:18.401703",
+    "job": "Java Developer C2C",
+    "company": "Robert Half",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
+  },
+  "7b647bd9cf86": {
+    "email": "careers@covetus.com",
+    "date": "2026-12-30T01:10:23.354645",
+    "last_contact": "2026-12-30T01:10:23.354645",
+    "job": "Java Developer C2C",
+    "company": "Covetus",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
+  },
+  "c85338b2aa4d": {
+    "email": "careers@virtusa.com",
+    "date": "2026-12-30T01:10:26.120179",
+    "last_contact": "2026-12-30T01:10:26.120179",
+    "job": "Java Developer C2C",
+    "company": "Virtusa",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
   }
 }
