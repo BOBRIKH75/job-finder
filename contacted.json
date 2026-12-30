@@ -1391,5 +1391,74 @@
     "replied": false,
     "bounced": true,
     "re_engage_count": 0
+  },
+  "8fbacbc63fc5": {
+    "email": "ftadaaa@conduent.com",
+    "date": "2026-12-30T20:27:57.010979",
+    "job": "Java Developer (MMIS - 8 years + experience)",
+    "company": "Conduent",
+    "url": "https://www.indeed.com/viewjob?jk=a0e879b713efbfdc",
+    "recruiter": null,
+    "smtp_verified": true,
+    "us_score": 1,
+    "us_reasons": [
+      "corp-domain"
+    ]
+  },
+  "a923970ab399": {
+    "email": "info@prominent.com",
+    "date": "2026-12-30T20:34:11.417113",
+    "last_contact": "2026-12-30T20:34:11.417113",
+    "job": "Java Developer C2C",
+    "company": "Prominent",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
+  },
+  "9a1c7a134c6b": {
+    "email": "hr@prosum.com",
+    "date": "2026-12-30T20:34:13.768133",
+    "last_contact": "2026-12-30T20:34:13.768133",
+    "job": "Java Developer C2C",
+    "company": "Prosum",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
+  },
+  "a4c80931a7ff": {
+    "email": "jobs@aquent.com",
+    "date": "2026-12-30T20:34:15.705054",
+    "last_contact": "2026-12-30T20:34:15.705054",
+    "job": "Java Developer C2C",
+    "company": "Aquent",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
+  },
+  "61d5d296b0eb": {
+    "email": "info@pacergroup.com",
+    "date": "2026-12-30T20:34:17.852361",
+    "last_contact": "2026-12-30T20:34:17.852361",
+    "job": "Java Developer C2C",
+    "company": "Pacer Group",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
   }
 }
