@@ -9,34 +9,6 @@
 "Create alert",
 "",
 "",
-"Senior Software Engineer - Jav",
-"",
-"",
-"Software Engineer Senior"
-],
-"heads": [
-"Senior Engineer",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Similar Jobs"
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Senior Engineer",
-"ts": 1797765705
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
-"Create alert",
-"",
-"",
 "Lead Java Developer",
 "",
 "",
@@ -679,5 +651,33 @@
 "path": "https://www.dice.com/job-detail/ID",
 "title": "Senior Java Cloud Engineer",
 "ts": 1798573351
+},
+{
+"btns": [
+"Accept All",
+"Reject Non-Essential",
+"Manage Settings",
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Create alert",
+"",
+"",
+"Full Stack Software Engineer"
+],
+"heads": [
+"Select language                                   ",
+"Select language                                   ",
+"Select language",
+"Select language",
+"",
+""
+],
+"dialog": true,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "Full Stack Engineer",
+"ts": 1798650339
 }
 ]
