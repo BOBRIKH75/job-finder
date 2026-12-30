@@ -70,6 +70,12 @@ _STACK_SIGNALS = ("microservice", "kafka", "kubernetes", "aws", "distributed sys
                   "rest api", "restful", "event-driven", "spring", "jvm", "grpc", "postgres")
 
 
+_LOCAL_ONLY_TITLE = re.compile(
+    r"(only local|locals? only|local candidates?|local to|must be local|local only|\bf2f\b|"
+    r"face[- ]to[- ]face|onsite only|on-site only)", re.I)
+_COLORADO_OR_REMOTE = re.compile(r"(\bremote\b|\bcolorado\b|\bdenver\b|,\s*co\b|\bparker\b)", re.I)
+
+
 def _norm(s):
     return (s or "").lower()
 
@@ -86,6 +92,11 @@ def score_job(title, description="", location=""):
     for neg in TITLE_NEGATIVES:
         if neg in t:
             return (-100, [f"title negative: '{neg.strip()}'"])
+
+    # Roles tied to an office in another state ("ONLY LOCAL & F2F MUST") cannot be done from
+    # Colorado, so applying only burns the recruiter's goodwill. Remote/Colorado titles pass.
+    if _LOCAL_ONLY_TITLE.search(t) and not _COLORADO_OR_REMOTE.search(t):
+        return (-100, ["title requires local/onsite candidates"])
 
     # Title must be an engineering/dev role at all (JD text alone must not rescue e.g. "Operations Associate").
     if not re.search(r"\b(engineer|developer|programmer|architect|swe|sde|software|backend|back-end|"
