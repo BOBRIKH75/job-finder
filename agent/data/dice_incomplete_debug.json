@@ -9,34 +9,6 @@
 "Create alert",
 "",
 "",
-"Full Stack Java Developer",
-"",
-"",
-"Lead Java Developer"
-],
-"heads": [
-"Java Developer with React.js",
-"Dice Job Match Score\u2122",
-"Job Details",
-"Skills",
-"Summary",
-"Job Description"
-],
-"dialog": false,
-"path": "https://www.dice.com/job-detail/ID",
-"title": "Java Developer with React.js",
-"ts": 1797797971
-},
-{
-"btns": [
-"Career Resources",
-"BR",
-"",
-"",
-"Continue Application",
-"Create alert",
-"",
-"",
 "Java Developer"
 ],
 "heads": [
@@ -679,5 +651,33 @@
 "path": "https://www.dice.com/job-detail/ID",
 "title": "Senior Java Cloud Engineer",
 "ts": 1798662248
+},
+{
+"btns": [
+"Accept All",
+"Reject Non-Essential",
+"Manage Settings",
+"Career Resources",
+"BR",
+"",
+"",
+"Continue Application",
+"Create alert",
+"",
+"",
+"Full Stack Software Engineer"
+],
+"heads": [
+"Select language                                   ",
+"Select language                                   ",
+"Select language",
+"Select language",
+"",
+""
+],
+"dialog": true,
+"path": "https://www.dice.com/job-detail/ID",
+"title": "Full Stack Engineer",
+"ts": 1798742833
 }
 ]
