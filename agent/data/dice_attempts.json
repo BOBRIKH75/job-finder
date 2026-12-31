@@ -1,19 +1,5 @@
 [
 {
-"jid": "f0e2155d-9e1e-429d-885a-340b4e0076c7",
-"title": "Java APIGEE Platform Engineer",
-"company": "Enexus Global",
-"result": "already_applied",
-"ts": 1797472061.452838
-},
-{
-"jid": "edf22b8c-0aa2-48d2-835e-962c6369618c",
-"title": "Java Backend Developer",
-"company": "SolutionIT, Inc.",
-"result": "already_applied",
-"ts": 1797472085.20613
-},
-{
 "jid": "c4f7b876-6193-421e-86af-7be24908d942",
 "title": "FHIR Java Developer",
 "company": "TEKsystems c/o Allegis Group",
@@ -2523,7 +2509,14 @@
 "jid": "3b90a8bb-cb40-420b-8f24-ae8e2976a4cd",
 "title": "Java Sr. Developer",
 "company": "iPeople Infosystems LLC",
-"result": "submitted",
+"result": "email_confirmed",
 "ts": 1798676483.22877
+},
+{
+"jid": "bea3611f-65de-4951-9dc4-d3b7727a77b8",
+"title": "Java Developer",
+"company": "SDH Systems",
+"result": "email_confirmed",
+"ts": 1798681769.845193
 }
 ]
