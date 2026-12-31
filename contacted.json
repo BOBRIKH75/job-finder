@@ -1488,5 +1488,32 @@
     "replied": false,
     "bounced": true,
     "re_engage_count": 0
+  },
+  "0794ce8874b3": {
+    "email": "alokg@a2talenthire.com",
+    "date": "2026-12-31T20:42:26.391525",
+    "job": "Java Full Stack / Backend Developer \u2013 Spring Boot, Microservices & Cloud",
+    "company": "A2 TalentHire LLC",
+    "url": "https://www.indeed.com/viewjob?jk=dbb5f7541a551e9d",
+    "recruiter": null,
+    "smtp_verified": true,
+    "us_score": 1,
+    "us_reasons": [
+      "corp-domain"
+    ]
+  },
+  "07d8b5fe8933": {
+    "email": "careers@mindcomputing.com",
+    "date": "2026-12-31T20:47:18.757819",
+    "last_contact": "2026-12-31T20:47:18.757819",
+    "job": "Java Developer C2C",
+    "company": "Mind Computing",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
   }
 }
