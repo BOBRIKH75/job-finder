@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:54:08.110533+00:00",
+  "generated_at": "2027-01-01T06:54:45.406002+00:00",
   "runner": {
     "status": "online",
     "busy": false,
@@ -7,16 +7,16 @@
   },
   "platforms": {
     "indeed": {
-      "last_success": "2027-01-01T05:15:49Z",
-      "last_run": "2027-01-01T05:15:49Z",
+      "last_success": "2027-01-01T06:17:13Z",
+      "last_run": "2027-01-01T06:17:13Z",
       "last_conclusion": "success",
       "expiry_detected": true,
       "confirmed_24h": 4,
       "confirmed_7d": 11
     },
     "dice": {
-      "last_success": "2027-01-01T04:34:46Z",
-      "last_run": "2027-01-01T04:34:46Z",
+      "last_success": "2027-01-01T06:36:18Z",
+      "last_run": "2027-01-01T06:36:18Z",
       "last_conclusion": "success",
       "expiry_detected": true,
       "confirmed_24h": 3,
