@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T20:45:22.943440+00:00",
+  "generated_at": "2027-01-01T20:48:23.496380+00:00",
   "runner": {
     "status": "online",
-    "busy": true,
+    "busy": false,
     "offline_hours": 0
   },
   "platforms": {
@@ -23,8 +23,8 @@
       "confirmed_7d": 52
     },
     "greenhouse": {
-      "last_success": "2027-01-01T18:48:37Z",
-      "last_run": "2027-01-01T18:48:37Z",
+      "last_success": "2027-01-01T20:47:45Z",
+      "last_run": "2027-01-01T20:47:45Z",
       "last_conclusion": "success",
       "expiry_detected": false,
       "confirmed_24h": 0,
