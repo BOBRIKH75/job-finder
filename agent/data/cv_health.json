@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:03:42.595128+00:00",
+  "generated_at": "2027-01-02T08:04:35.210118+00:00",
   "runner": {
     "status": "online",
     "busy": true,
@@ -7,16 +7,16 @@
   },
   "platforms": {
     "indeed": {
-      "last_success": "2027-01-02T05:54:53Z",
-      "last_run": "2027-01-02T05:54:53Z",
+      "last_success": "2027-01-02T07:06:09Z",
+      "last_run": "2027-01-02T07:06:09Z",
       "last_conclusion": "success",
       "expiry_detected": true,
       "confirmed_24h": 1,
       "confirmed_7d": 12
     },
     "dice": {
-      "last_success": "2027-01-02T06:55:09Z",
-      "last_run": "2027-01-02T06:55:09Z",
+      "last_success": "2027-01-02T07:51:26Z",
+      "last_run": "2027-01-02T07:51:26Z",
       "last_conclusion": "success",
       "expiry_detected": true,
       "confirmed_24h": 0,
@@ -48,11 +48,12 @@
     "zero_dice",
     "zero_linkedin"
   ],
-  "alerts_sent": [],
+  "alerts_sent": [
+    "zero_dice"
+  ],
   "alerts_suppressed": [
     "expiry_indeed",
     "expiry_dice",
-    "zero_dice",
     "zero_linkedin"
   ]
 }
