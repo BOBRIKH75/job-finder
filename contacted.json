@@ -80,5 +80,33 @@
     "replied": false,
     "bounced": true,
     "re_engage_count": 0
+  },
+  "540b7f68794b": {
+    "email": "hr@bny.com",
+    "date": "2027-01-02T01:03:39.449537",
+    "last_contact": "2027-01-02T01:03:39.449537",
+    "job": "Java Developer C2C",
+    "company": "BNY",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
+  },
+  "50d7170dab9c": {
+    "email": "careers@intellibus.com",
+    "date": "2027-01-02T01:03:41.108017",
+    "last_contact": "2027-01-02T01:03:41.108017",
+    "job": "Java Developer C2C",
+    "company": "Intellibus",
+    "recruiter": "Recruiting Team",
+    "title": "Recruiter",
+    "source": "smtp_verified",
+    "url": "",
+    "replied": false,
+    "bounced": true,
+    "re_engage_count": 0
   }
 }

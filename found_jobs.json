@@ -1,100 +1,61 @@
 {
   "jobs": [
     {
-      "title": "Software Engineering Technical Leader, Account Management - ThousandEyes (Hybrid)",
-      "company": "Cisco",
-      "url": "https://www.indeed.com/cmp/Cisco",
+      "title": "Senior Systems Engineer",
+      "company": "Base-2 Solutions, LLC",
+      "url": "https://www.indeed.com/cmp/Base--2-Solutions,-LLC-1",
       "linkedin_url": "",
-      "location": "Austin, TX, USA",
-      "description": "**The application window is expected to close on:** 01/30/2027This position may perform work that the U.S. government has specified can only be performed by a U.S. citizen on U.S. soil.\n  \n  \nMeet the Team\n  \n  \nThe Account Management Platform team at Cisco ThousandEyes builds and operates the mission-critical foundation for shared identity, authentication, fine-grained authorization, and enterprise contract enforcement across our global Digital Experience Assurance platform. Our services provide the secure gateway through which Fortune 500 enterprises, government agencies, and global organizations access, configure, and scale their network observability infrastructure. Operating at the intersection of high-velocity distributed systems, cloud security, and identity modernization, we collaborate across Cisco business units-including Meraki and the broader Networking Platforms Organization-to deliver unified Single Sign-On (SSO), Role-Based Access Control (RBAC), and multi-tenant account capabilities. We are an engineering-driven, high-ownership team tackling complex scalability, multi-region data sovereignty, and decoupled microservices architecture at internet scale.\n  \n  \nYour Impact\n  \n  \nAs a Software Engineering Technical Leader on the Account Management Platform team, you will drive the architectural vision, technical roadmaps, and microservices implementation for identity and user access across ThousandEyes and broader Cisco integrations. You will architect and deliver secure, high-throughput APIs handling millions of authentication and authorization transactions daily under strict latency and availability service level agreements. In this role, you will establish technical standards, lead cross-functional system design reviews, and mentor engineers to maintain high thresholds for software reliability, security posture, and operational resilience.\n  \n  \n\n* Define the technical architecture, microservices strategy, and API contracts for identity lifecycle manag",
-      "score": 69,
-      "is_c2c": false,
-      "rate": "$151600.0-$307800.0/yearly",
-      "source": "indeed",
-      "found_at": "2027-01-01T21:02:12.666410"
-    },
-    {
-      "title": "Senior Lead Developer",
-      "company": "Barclays",
-      "url": "https://www.indeed.com/cmp/Barclays",
-      "linkedin_url": "",
-      "location": "Whippany, NJ, USA",
-      "description": "Date live: 12/31/2026\n\nBusiness Area: Markets Post Trade\n\nArea of Expertise: Technology\n\nContract: Permanent\n\nReference Code: JR-0000127933\n\nSalary / Rate **$ 170,000.00 - $ 230,000.00**\n\n  \n\nEmbark on a transformative journey as a Senior Lead Developer. At Barclays, our vision is clear \u2013to redefine the future of banking and help craft innovative solutions. Join the Strategic Settlement Solution team at the forefront of modernizing Barclays' Post-Trade technology landscape, designing and delivering strategic settlement solutions that underpin critical financial markets operations. As a technical authority, you will shape the architecture and engineering direction of highly resilient, scalable, event-driven platforms, while pioneering the adoption of AI-driven development and Agentic SDLC practices to transform how enterprise software is designed, built, tested and delivered. This is an opportunity to influence strategic technology direction, advance next-generation engineering practices and mentor talented developers while delivering innovative solutions with meaningful business impact.\n\n  \n  \n\nTo be successful as a Senior Lead Developer, you should have:\n\n  \n  \n\n* Possess extensive Java engineering experience and technical guidance capabilities in designing, developing and delivering enterprise-scale applications using Java, Spring Boot and microservices, with demonstrated ability to drive sophisticated technical projects, establish engineering standards and directly contribute to solution design, development, code reviews, and problem-solving\n* Exhibit practical experience delivering software using Claude Code and agentic AI workflows, with the ability to design, implement and advance AI-enabled SDLC practices across requirements evaluation, development, testing and validation, while maintaining human oversight, security measures and engineering governance to enhance delivery speed, quality and productivity\n* Experience modernizing complex legacy applications into",
-      "score": 64,
-      "is_c2c": false,
-      "rate": "$170000.0-$230000.0/yearly",
-      "source": "indeed",
-      "found_at": "2027-01-01T21:02:12.666470"
-    },
-    {
-      "title": "Software Development Engineer",
-      "company": "Oak Street Health, part of CVS Health",
-      "url": "https://www.indeed.com/cmp/Oak-Street-Health,-Part-of-CVS-Health",
-      "linkedin_url": "",
-      "location": "Washington, DC, USA",
-      "description": "We\u2019re reimagining health care, making it more affordable, accessible, and connected. At CVS Health\u00ae, you\u2019ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger \u2014 helping to simplify health care one person, one family and one community at a time.\n\n**About the role**\n------------------\n\nOur engineering teams build the software that powers clinical care delivery at Oak Street Health \u2014 patient scheduling, care coordination, clinical records, and the integrations that connect our systems to health networks across the country. As a Software Engineer, you'll build and maintain backend services and APIs as part of a cross-functional delivery team, contributing to a distributed system that directly affects patient outcomes.\n\n**What you'll do**\n------------------\n\n* Build and maintain backend microservices and APIs using Kotlin/Spring Boot\n* Work with product, design, and frontend engineers to translate requirements into reliable backend features\n* Write unit and integration tests to ensure reliability and correctness\n* Participate in code reviews to give and receive feedback\n* Work within an event-driven, Kafka-based architecture across service boundaries\n* Contribute to CI/CD automation and development workflow improvements\n\n**Minimum Qualifications**\n--------------------------\n\nWe encourage you to apply even if you don't meet every requirement. We're building a team with diverse backgrounds and perspectives.\n\n* 3+ years building backend services or APIs \u2014 professional experience, bootcamp, or significant project work\n* Proficiency with Kotlin, Java, or another JVM language\n* Familiarity with REST API design and consumption\n* Experience using Git for collaborative development\n* Ability to write clear, testable code and explain your technical decisions\n\n**Preferred Qualifications**\n----------------------------\n\n* Experience buil",
-      "score": 51,
-      "is_c2c": false,
-      "rate": "$64890.0-$173040.0/yearly",
-      "source": "indeed",
-      "found_at": "2027-01-01T21:02:12.666552"
-    },
-    {
-      "title": "DevSecOps Engineer, Senior",
-      "company": "Booz Allen Hamilton",
-      "url": "https://www.indeed.com/cmp/Booz-Allen-Hamilton",
-      "linkedin_url": "",
-      "location": "Detroit, MI, USA",
-      "description": "DevSecOps Engineer, Senior\n\n**The Opportunity:**\n\nAt Booz Allen, we are advancing our emerging product business by building innovative AI-driven solutions, including agentic cybersecurity products. We are seeking a Senior DevSecOps Engineer to join our internal product engineering team. This role focuses on establishing and operating robust infrastructure for our agentic products, with an emphasis on Infrastructure as Code (IaC) and integrating security into DevOps practices. You will design and implement a fully matured CI/CD pipeline using GitHub and AWS, spanning development, integration, staging, and production environments. As a key contributor, you'll ensure our products are secure, scalable, and market-ready, driving efficiency and innovation in our cybersecurity offerings.\n\n**What You\u2019ll Work On:**\n\n* Design, implement, and maintain automated CI/CD pipelines using GitHub Actions, integrated seamlessly with AWS services to support agentic AI product deployments across dev, integration, staging, and production environments.\n* Develop and manage IaC using tools like Terraform or AWS CloudFormation to provision and configure AWS resources, ensuring consistency, scalability, and security.\n* Embed security controls, automated testing, including vulnerability scanning and compliance checks, and monitoring into the development lifecycle to mitigate risks in agentic product workflows.\n* Configure and optimize AWS services such as EC2, S3, Lambda, or ECS/EKS, for high availability, performance, and cost-efficiency, tailored to AI-driven cybersecurity applications.\n* Work closely with AI engineers, product managers, and developers to align infrastructure with product needs, troubleshoot issues, and foster a culture of automation and security.\n* Monitor pipeline performance, implement best practices for disaster recovery and scaling, and stay ahead of emerging DevSecOps trends to enhance product reliability and market value.\n\nJoin us. The world can\u2019t wait.\n\n**You Have:*",
-      "score": 41,
-      "is_c2c": false,
-      "rate": "$77600.0-$176000.0/yearly",
-      "source": "indeed",
-      "found_at": "2027-01-01T21:02:12.666606"
-    },
-    {
-      "title": "Senior AWS Developer \u2013 NC DHHS (Raleigh, NC | Hybrid)",
-      "company": "Connectdotssolution LLC",
-      "url": "https://www.indeed.com/viewjob?jk=b66858b8af307e82",
-      "linkedin_url": "",
-      "location": "Raleigh, NC, USA",
-      "description": "**Company** ConnectDotsSolution LLC  \n**Client** NC Department of Health and Human Services  \n**Location** Raleigh, NC | Hybrid  \n**Employment Type** W-2 Contract Only  \n**Requisition ID** 808496  \n**Contract Dates** September 8, 2026 \u2013 September 7, 2027\n\nAbout the Role\n\nConnectDotsSolution is seeking a Senior AWS Developer to support NC DHHS data modernization initiatives. The candidate will collaborate with ITD and the Division of Public Health to design, develop and maintain secure, scalable AWS solutions.\n\nKey Responsibilities\n\n* Design and build enterprise AWS data lakes and high volume data pipelines.\n* Modernize legacy applications through cloud migration and refactoring.\n* Develop custom ETL processes using Python and AWS services.\n* Implement data governance, encryption, access controls and auditing.\n* Develop CI/CD pipelines and infrastructure automation.\n* Provide technical guidance, troubleshooting and architectural risk assessments.\n\nRequired Qualifications\n\n* 10+ years of professional software development experience.\n* 10 years of experience with AWS cloud services and data processing, as specified by the agency.\n* 7+ years of AWS ETL and data pipeline development.\n* 7+ years of Java, J2EE, Spring and Hibernate experience.\n* 7+ years of cloud modernization and DevOps experience.\n* Hands-on Python, SQL and AWS security experience.\n* AWS Glue, Lambda, S3, Kinesis, Athena, EMR and SageMaker.\n* Agile/Scrum experience.\n* Availability for hybrid work in Raleigh, NC.\n\nPreferred Qualifications\n\n* AWS certification.\n* Power BI or Amazon QuickSight.\n* State government experience.\n\n**How to Apply**\n\n**Apply directly through Indeed** with your updated r\u00e9sum\u00e9 highlighting your AWS data lake, Python, Java and cloud modernization experience.\n\n**Join the CDS IT Consultant Network**\n\nWe encourage qualified professionals to register now for consideration as matching agency requisitions become available.\n\n**Explore career opportunities:** https://connectdotssolution.com/",
-      "score": 39,
-      "is_c2c": false,
-      "rate": "$65.0-$72.0/hourly",
-      "source": "indeed",
-      "found_at": "2027-01-01T21:02:12.666648"
-    },
-    {
-      "title": "Staff Software Development Engineer",
-      "company": "CVS Health",
-      "url": "https://www.indeed.com/cmp/CVS-Health",
-      "linkedin_url": "",
-      "location": "Washington, DC, USA",
-      "description": "We\u2019re reimagining health care, making it more affordable, accessible, and connected. At CVS Health\u00ae, you\u2019ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger \u2014 helping to simplify health care one person, one family and one community at a time.\n\n**About the role**\n------------------\n\nAs a Staff Software Engineer, you'll work at the boundary between individual service teams and the larger system \u2014 identifying the architectural problems that teams can't solve alone and building the standards that let senior engineers ship faster. You ask \"should we be building this?\" before the organization commits to a path. You lead through technical influence and by making the engineers around you more effective.\n\n**What you'll do**\n------------------\n\n* Identify and resolve systemic risks across service teams \u2014 coupling, scalability bottlenecks, observability gaps\n* Define paved roads \u2014 reusable patterns, tooling, and documentation that reduce cognitive load across teams\n* Partner with engineering and product leadership to shape technical strategy and translate tradeoffs into business terms\n* Own cross-cutting technical concerns: event schema governance, API contract standards, observability strategy\n* Lead cross-team design reviews, surface architectural concerns early, and mentor senior engineers\n* Surface root causes \u2014 distinguish symptoms from systemic problems and drive resolution\n* Represent engineering in cross-functional conversations where technical feasibility shapes product and business direction\n\n**Minimum Qualifications**\n--------------------------\n\n* 8+ years building distributed backend systems in production, with meaningful time at cross-team or platform scope\n* Deep expertise in systems design \u2014 distributed architecture, fault tolerance, and resiliency patterns\n* Demonstrated ability to identify systemic problems and",
-      "score": 36,
-      "is_c2c": false,
-      "rate": "$106605.0-$284280.0/yearly",
-      "source": "indeed",
-      "found_at": "2027-01-01T21:02:12.666687"
-    },
-    {
-      "title": "FS Java AWS EKS Kafka",
-      "company": "Kforce Inc",
-      "url": "https://www.linkedin.com/jobs/view/4505443182",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4505443182",
-      "location": "Boston, MA, USA",
-      "description": "nan",
-      "score": 30,
+      "location": "Bethesda, MD, USA",
+      "description": "* **Requisition ID:** 6276\n* **Standard Title:**\n* **Required Security Clearance:** Top Secret/SCI\n* **Location:** Bethesda, MD\n* **Work Type:** On-Site\n* **Shift:** First\n* **Referral Eligibility:** Eligible\n* **U.S. Citizenship Required?** Yes\n* **Sign-On Bonus:** 5,000.00\n\nEligible for a $5,000 sign on bonus, subject to the terms of the offer letter.\n\n**Position Summary**\n--------------------\n\nBase-2 Solutions is seeking a Senior Systems Engineer to play a critical role in the design, engineering, development, and deployment of software supporting the DIA-NMEC DOMEX Technology Platform (DTP). The position supports the DOMEX Data Discovery Platform (D3P) Modernization program and DIA-OSIC's mission to centralize and standardize Open Source Intelligence (OSINT) TCPED across the DoD and IC enterprise. The Senior Systems Engineer will work closely with leadership and government leads to decompose high priority requirements into delivered solutions, executing requirements analysis, design, system integration, and testing. The role involves leading an application team to maintain continuous software enhancements and deployments, managing risks, escalating impediments, and driving continuous process improvement.\n\n**Essential Duties and Responsibilities**\n-----------------------------------------\n\n* Manage, direct, coordinate, and provide technical direction for all aspects of the team's development efforts.\n* Plan, design, and oversee implementation of software development solutions.\n* Provide technical support, coordination, and execution of systems engineering activities including feature/requirements analysis, design, implementation planning, integration and test, sustainment, documentation, deployment, and system assessment.\n* Ensure sound engineering practices are followed.\n* Provide direction for interpretation and application of policies and procedures to engineering and development activities.\n* Develop a working knowledge of government business processes and pr",
+      "score": 67,
       "is_c2c": false,
       "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.666727"
+      "source": "indeed",
+      "found_at": "2027-01-02T00:56:55.523630"
+    },
+    {
+      "title": "Senior Architect - Apple Ads",
+      "company": "Apple",
+      "url": "https://www.indeed.com/cmp/Apple",
+      "linkedin_url": "",
+      "location": "Cupertino, CA, USA",
+      "description": "Summary\n  \n  \nAt Apple, we believe in the power of technology to enrich people\u2019s lives. Everything we build is designed to empower people, including our advertising platform. We deliver ads in a way that benefits both customers and advertisers \u2014 helping people discover content, supporting creators, and protecting and respecting everyone\u2019s privacy. Our technology makes advertising possible on the App Store, Maps, Apple News, Stocks, and Apple TV. We help developers and marketers of all sizes drive app discovery across the App Store. Our ads on Maps helps enables a new way for customers to discover relevant businesses and for businesses of all sizes to grow, with privacy and the customer experience at the center. Our display ads on Apple News and Stocks let advertisers promote their products alongside trusted content in a brand-safe environment, while supporting publishers and journalists. Sponsorship integrations and experiences in live sports on Apple TV help advertisers connect with captivated audiences. Everything we do is with the unwavering commitment to privacy you expect from Apple. Because when advertising is done right, it benefits everyone. The Ad Platforms engineering team takes a customer-centric approach to building advertising products, platforms and algorithms that are secure, innovative and preserve our customers\u2019 privacy. Engineering, Operations and Product Excellence are the three key pillars for our team. We are looking for a seasoned Senior Architect who can work with key stakeholders within the organization to drive the technology strategy for Demand platform capabilities!\n  \n  \nDescription\n  \n  \nThe ideal candidate for Senior Ad Platform Architect will come from the ranks of the industry\u2019s most senior and experienced engineers. They will possess extraordinary capabilities ranging from high-level vision to low-level implementation, spanning both large-scale distributed backend systems and modern frontend web applications. The Senior Architect wil",
+      "score": 62,
+      "is_c2c": false,
+      "rate": "$216200.0-$394000.0/yearly",
+      "source": "indeed",
+      "found_at": "2027-01-02T00:56:55.523677"
+    },
+    {
+      "title": "DevOps Software Engineer",
+      "company": "Base-2 Solutions, LLC",
+      "url": "https://www.indeed.com/cmp/Base--2-Solutions,-LLC-1",
+      "linkedin_url": "",
+      "location": "Bethesda, MD, USA",
+      "description": "* **Requisition ID:** 6278\n* **Standard Title:**\n* **Required Security Clearance:** Top Secret/SCI\n* **Location:** Bethesda, MD\n* **Work Type:** On-Site\n* **Shift:** First\n* **Referral Eligibility:** Eligible\n* **U.S. Citizenship Required?** Yes\n* **Sign-On Bonus:** 5,000.00\n\nEligible for a $5,000 sign on bonus, subject to the terms of the offer letter.\n\n**Position Summary**\n--------------------\n\nBase-2 Solutions is seeking a DevOps Software Engineer to design, develop, and deploy a state-of-the-art technology stack supporting the DOMEX Data Discovery Platform (D3P) Modernization program. The role supports the mission to centralize and standardize Tasking, Collection, Processing, Exploitation and Dissemination (TCPED) of Open Source Intelligence (OSINT) across the Defense Intelligence Enterprise (DIE). The engineer will work as part of a mission-focused, solutions-oriented, and adaptive team that values inclusion, innovation, collaboration, and professional development. Most work is conducted on-site in Bethesda, MD, with a flexible schedule and occasional remote tasks.\n\n**Essential Duties and Responsibilities**\n-----------------------------------------\n\n* Deploy, triage, and maintain a production big data pipeline using a microservice architecture running on Kubernetes, Elasticsearch backend, and Kafka messaging.\n* Enhance and maintain CI/CD and DevOps scripts and processes including AI-integrated solutions for failure analysis, security, and compliance to facilitate faster development, quicker error detection, and resilient deployments.\n* Design, develop, and support scalable, redundant infrastructure including physical and virtualized environments.\n* Configure Kubernetes continuous deployments using Helm, YAML, and ArgoCD.\n* Collaborate with System Engineers to design solutions for new features and requirements.\n* Provide technical input to systems engineering documentation and diagrams/models in coordination with systems engineering and architect teams.\n* Partic",
+      "score": 51,
+      "is_c2c": false,
+      "rate": "$nan-$nan/nan",
+      "source": "indeed",
+      "found_at": "2027-01-02T00:56:55.523710"
+    },
+    {
+      "title": "Java Full Stack Architect + AI",
+      "company": "Cognizant",
+      "url": "https://www.indeed.com/cmp/Cognizant-f7abe767",
+      "linkedin_url": "",
+      "location": "Phoenix, AZ, USA",
+      "description": "### **Job Description: Full Stack Engineer (FSE) + AI**\n\n**Experience: 15+ Years**\n\n* Seeking a highly experienced **Full Stack Engineer with strong AI/GenAI expertise** to design and deliver scalable, enterprise-grade applications.\n* Strong hands-on experience with **Java/Python, React/Angular, Node.js, microservices, REST APIs, and cloud platforms (AWS/Azure/GCP)**.\n* Proven experience integrating **Generative AI, LLMs, RAG, AI agents, and frameworks such as LangChain/LangGraph** into enterprise applications.\n* Expertise in **system architecture, cloud-native development, CI/CD, DevOps, and production deployments**.\n* Must be a **hands-on technical leader** capable of driving end-to-end solution design, development, AI integration, and mentoring engineering teams.\n\nThe annual salary for this position is between $170-200K depending on experience and other qualifications of the successful candidate.\n\nThis position is also eligible for Cognizant\u2019s discretionary annual incentive program, based on performance and subject to the terms of Cognizant\u2019s applicable plans.\n\nBenefits: Cognizant offers the following benefits for this position, subject to applicable eligibility requirements:\n\n* Medical/Dental/Vision/Life Insurance\n* Paid holidays plus Paid Time Off\n* 401(k) plan and contributions\n* Long-term/Short-term Disability\n* Paid Parental Leave\n* Employee Stock Purchase Plan\n\nDisclaimer: The salary, other compensation, and benefits information is accurate as of the date of this posting. Cognizant reserves the right to modify this information at any time, subject to applicable law.\n\nThe annual salary for this position is between $ depending on experience and other qualifications of the successful candidate.\n\nThis position is also eligible for Cognizant\u2019s discretionary annual incentive program, based on performance and subject to the terms of Cognizant\u2019s applicable plans.\n\nBenefits: Cognizant offers the following benefits for this position, subject to applicable eligibility",
+      "score": 36,
+      "is_c2c": false,
+      "rate": "$170000.0-$200000.0/yearly",
+      "source": "indeed",
+      "found_at": "2027-01-02T00:56:55.523742"
     },
     {
       "title": "TechFetch C2C Java Role",
       "company": "C2C Vendor",
-      "url": "https://www.techfetch.com/job-description/senior-java-solutions-architect-ai-gcp-microservices-mcp-albany-in-j3635648",
+      "url": "https://www.techfetch.com/job-description/senior-mainframe-developer-java-opentext-exstream-cobol-albany-in-j3635609",
       "linkedin_url": "",
       "location": "USA (C2C)",
       "description": "",
@@ -102,103 +63,12 @@
       "is_c2c": false,
       "rate": "$nan-$nan/nan",
       "source": "techfetch_c2c",
-      "found_at": "2027-01-01T21:02:12.666765"
-    },
-    {
-      "title": "CNO Developer, Senior",
-      "company": "Booz Allen Hamilton",
-      "url": "https://www.indeed.com/cmp/Booz-Allen-Hamilton",
-      "linkedin_url": "",
-      "location": "McLean, VA, USA",
-      "description": "CNO Developer, Senior\n\n**The Opportunity:**\n\nAs a Senior CNO Developer, you'll support high impact cyber missions by leading a team developing advanced cyber capabilities and conducting vulnerability research across various platforms. You'll apply subject matter expertise in reverse engineering, exploit development, and platform specific analysis to identify, analyze, and utilize unknown software vulnerabilities. We\u2019re looking for someone like you to flex your problem-solving prowess in a rapidly evolving systems security research and development environment.\n\nYou will design and develop cyber capabilities, perform hands on vulnerability research, and execute detailed software reverse engineering across a range of technologies. You will analyze complex systems, discover and exploit vulnerabilities, support exploit development, and build bespoke tooling used by operators and analysts.\n\n  \n\nCandidates who want their technical expertise to matter, and who thrive in challenging, meaningful problem spaces, will find this work uniquely rewarding. You\u2019ll collaborate within a multidisciplinary cyber team and operate in an environment that values innovation, autonomy, and deep technical skill. Using your computer network operations expertise, you\u2019ll determine what the art of the possible is and what can be done - and then you\u2019ll bring it to life for your clients.\n\nJoin us. The world can\u2019t wait.\n\n**You Have:**\n\n* 8+ years of experience developing and maintaining custom CNO capabilities for Windows, Linux, Unix, or embedded environments\n* Experience developing, testing, and debugging low-level software using C, C++, and Python development environments\n* Experience with software and firmware code assembly, disassembly, software de-buggers, and diagnostic tools, such as IDA Pro, Ghidra, WinDbg, x64dbg, and gdb\n\n* Ability to identify, analyze, and exploit software vulnerabilities\n* Ability to obtain a TS/SCI clearance\n* HS diploma or GED\n\n**Nice If You Have:**\n\n* Experience with ",
-      "score": 18,
-      "is_c2c": false,
-      "rate": "$99000.0-$225000.0/yearly",
-      "source": "indeed",
-      "found_at": "2027-01-01T21:02:12.666801"
-    },
-    {
-      "title": "Java Full Stack Engineer - Onsite",
-      "company": "Cognizant",
-      "url": "https://www.linkedin.com/jobs/view/4491858562",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4491858562",
-      "location": "Tampa, FL, USA",
-      "description": "nan",
-      "score": 15,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.666840"
-    },
-    {
-      "title": "Java Full Stack Engineer  - Onsite Tampa",
-      "company": "Cognizant",
-      "url": "https://www.linkedin.com/jobs/view/4506232496",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4506232496",
-      "location": "Tampa, FL, USA",
-      "description": "nan",
-      "score": 15,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.666877"
-    },
-    {
-      "title": "Java Backend Software Engineer III Kafka / Oracle / AWS",
-      "company": "JPMorganChase",
-      "url": "https://www.linkedin.com/jobs/view/4489415284",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4489415284",
-      "location": "Tampa, FL, USA",
-      "description": "nan",
-      "score": 15,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.666914"
-    },
-    {
-      "title": "Java Software Developer- Security Remediation - Remote",
-      "company": "Prominent",
-      "url": "https://www.linkedin.com/jobs/view/4504081744",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4504081744",
-      "location": "Greenwood Village, CO, USA",
-      "description": "nan",
-      "score": 10,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.666951"
-    },
-    {
-      "title": "Secret Cleared - Senior Java Developer",
-      "company": "Zachary Piper Solutions",
-      "url": "https://www.linkedin.com/jobs/view/4506753584",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4506753584",
-      "location": "Colorado Springs, CO, USA",
-      "description": "nan",
-      "score": 10,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.666988"
-    },
-    {
-      "title": "Java Developer (W2 Contract)",
-      "company": "Voto Consulting LLC",
-      "url": "https://www.linkedin.com/jobs/view/4506240765",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4506240765",
-      "location": "Jersey City, NJ, USA",
-      "description": "nan",
-      "score": 8,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667025"
+      "found_at": "2027-01-02T00:56:55.523771"
     },
     {
       "title": "Motion Recruitment Java Contract",
       "company": "Motion Recruitment",
-      "url": "https://motionrecruitment.com/tech-jobs/c-sharp\\",
+      "url": "https://motionrecruitment.com/tech-jobs/security-operations\\",
       "linkedin_url": "",
       "location": "USA",
       "description": "",
@@ -206,369 +76,46 @@
       "is_c2c": false,
       "rate": "$nan-$nan/nan",
       "source": "motion_recruitment",
-      "found_at": "2027-01-01T21:02:12.667062"
+      "found_at": "2027-01-02T00:56:55.523800"
     },
     {
-      "title": "Full Stack Java Developer | Charlotte, NC - hybrid | W2 ONLY",
-      "company": "Matlen Silver",
-      "url": "https://www.linkedin.com/jobs/view/4504220598",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4504220598",
-      "location": "Charlotte, NC, USA",
+      "title": "Senior Full Stack Software Engineer - Java, React, AWS",
+      "company": "Empower",
+      "url": "https://www.linkedin.com/jobs/view/4497743135",
+      "linkedin_url": "https://www.linkedin.com/jobs/view/4497743135",
+      "location": "Greenwood Village, CO, USA",
       "description": "nan",
-      "score": 0,
+      "score": 5,
       "is_c2c": false,
       "rate": "$nan-$nan/nan",
       "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667099"
+      "found_at": "2027-01-02T00:56:55.523833"
     },
     {
-      "title": "Senior Java Developer",
-      "company": "Raas Infotek",
-      "url": "https://www.linkedin.com/jobs/view/4507897601",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4507897601",
+      "title": "Urgent Role- Technical Java Lead/ Architect with Trading, Capital market Domain exp- Hybrid- NY",
+      "company": "Infinity Tech Group Inc",
+      "url": "https://www.linkedin.com/jobs/view/4506572293",
+      "linkedin_url": "https://www.linkedin.com/jobs/view/4506572293",
       "location": "New York, NY, USA",
       "description": "nan",
       "score": 0,
       "is_c2c": false,
       "rate": "$nan-$nan/nan",
       "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667140"
+      "found_at": "2027-01-02T00:56:55.523861"
     },
     {
-      "title": "Senior Java Developer",
-      "company": "RHP Marketing Private Limited",
-      "url": "https://www.linkedin.com/jobs/view/4505789773",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4505789773",
-      "location": "New York, NY, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667179"
-    },
-    {
-      "title": "Sr Java Developer [AQ-33202]",
-      "company": "Aquent",
-      "url": "https://www.linkedin.com/jobs/view/4505747342",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4505747342",
-      "location": "Roanoke, TX, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667216"
-    },
-    {
-      "title": "Java Developer - Mid Level [AQ-32817]",
-      "company": "Aquent",
-      "url": "https://www.linkedin.com/jobs/view/4504798524",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4504798524",
+      "title": "Senior Java Developer / Software Engineer 3- Austin local",
+      "company": "Vinsys Information Technology Inc",
+      "url": "https://www.linkedin.com/jobs/view/4506861288",
+      "linkedin_url": "https://www.linkedin.com/jobs/view/4506861288",
       "location": "Austin, TX, USA",
       "description": "nan",
       "score": 0,
       "is_c2c": false,
       "rate": "$nan-$nan/nan",
       "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667253"
-    },
-    {
-      "title": "Java Developer",
-      "company": "NextGenPros Inc",
-      "url": "https://www.linkedin.com/jobs/view/4506242008",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4506242008",
-      "location": "Alpharetta, GA, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667291"
-    },
-    {
-      "title": "Java Developer (IN-PERSON INTERVIEW)",
-      "company": "Sibitalent Corp",
-      "url": "https://www.linkedin.com/jobs/view/4506260028",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4506260028",
-      "location": "Pasadena, CA, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667329"
-    },
-    {
-      "title": "Mid-level Java Developer",
-      "company": "Stash Talent Services",
-      "url": "https://www.linkedin.com/jobs/view/4507313402",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4507313402",
-      "location": "Addison, TX, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667366"
-    },
-    {
-      "title": "Java Engineer (Healthcare / HL7 & FHIR)",
-      "company": "Smart IT Frame LLC",
-      "url": "https://www.linkedin.com/jobs/view/4506539285",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4506539285",
-      "location": "Pittsburgh, PA, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667403"
-    },
-    {
-      "title": "Java Developer",
-      "company": "Anagh Technologies Inc",
-      "url": "https://www.linkedin.com/jobs/view/4503832285",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4503832285",
-      "location": "Bentonville, AR, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667440"
-    },
-    {
-      "title": "Java Software Engineer",
-      "company": "The Judge Group",
-      "url": "https://www.linkedin.com/jobs/view/4496495650",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4496495650",
-      "location": "Chicago, IL, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667478"
-    },
-    {
-      "title": "Java Software Engineer",
-      "company": "ImpetusIT",
-      "url": "https://www.linkedin.com/jobs/view/4506254101",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4506254101",
-      "location": "Miami, FL, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667537"
-    },
-    {
-      "title": "Java AI Cloud",
-      "company": "Artech",
-      "url": "https://www.linkedin.com/jobs/view/4506318159",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4506318159",
-      "location": "Weehawken, NJ, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667581"
-    },
-    {
-      "title": "Java Developer",
-      "company": "Eliassen Group",
-      "url": "https://www.linkedin.com/jobs/view/4478908817",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4478908817",
-      "location": "Englewood, CO, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667620"
-    },
-    {
-      "title": "Java Developer",
-      "company": "Global Technical Talent, an Inc. 5000 Company",
-      "url": "https://www.linkedin.com/jobs/view/4505760535",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4505760535",
-      "location": "Mt. Laurel, NJ, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667657"
-    },
-    {
-      "title": "Java Software Engineer L1",
-      "company": "BeaconFire Inc.",
-      "url": "https://www.linkedin.com/jobs/view/4502569354",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4502569354",
-      "location": "Florida, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667695"
-    },
-    {
-      "title": "Full Stack Java Developer",
-      "company": "Kemper",
-      "url": "https://www.linkedin.com/jobs/view/4505972668",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4505972668",
-      "location": "Jacksonville, FL, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667732"
-    },
-    {
-      "title": "Java Fullstack Developer",
-      "company": "Tata Consultancy Services",
-      "url": "https://www.linkedin.com/jobs/view/4470039720",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4470039720",
-      "location": "Tampa, FL, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667770"
-    },
-    {
-      "title": "Java Technical Lead",
-      "company": "Tata Consultancy Services",
-      "url": "https://www.linkedin.com/jobs/view/4455447957",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4455447957",
-      "location": "Jacksonville, FL, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667806"
-    },
-    {
-      "title": "Senior Java Developer",
-      "company": "American Integrity Insurance Company",
-      "url": "https://www.linkedin.com/jobs/view/4504485121",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4504485121",
-      "location": "Tampa, FL, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667843"
-    },
-    {
-      "title": "Java Software Engineer",
-      "company": "BeaconFire Inc.",
-      "url": "https://www.linkedin.com/jobs/view/4500718918",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4500718918",
-      "location": "Florida, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667880"
-    },
-    {
-      "title": "Java Developer",
-      "company": "Virtusa",
-      "url": "https://www.linkedin.com/jobs/view/4502805785",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4502805785",
-      "location": "Tampa, FL, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667917"
-    },
-    {
-      "title": "Senior Java/Big Data Developer - VP",
-      "company": "Citi",
-      "url": "https://www.linkedin.com/jobs/view/4486922454",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4486922454",
-      "location": "Tampa, FL, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667955"
-    },
-    {
-      "title": "Java Backend Developer",
-      "company": "MACHINE LEARNING TECHNOLOGIES LLC",
-      "url": "https://www.linkedin.com/jobs/view/4506593473",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4506593473",
-      "location": "Austin, TX, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.667992"
-    },
-    {
-      "title": "Java Back End Developer",
-      "company": "Creed Staffing",
-      "url": "https://www.linkedin.com/jobs/view/4504485260",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4504485260",
-      "location": "Boston, MA, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.668030"
-    },
-    {
-      "title": "Lead Java Developer",
-      "company": "eTeam",
-      "url": "https://www.linkedin.com/jobs/view/4504193162",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4504193162",
-      "location": "Chicago, IL, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.668067"
-    },
-    {
-      "title": "Java Developer (Low Latency, FIX protocol exp) w/Strong financial domian experience - Onsite, Jersey City - W2 ONLY",
-      "company": "Yoh, A Day & Zimmermann Company",
-      "url": "https://www.linkedin.com/jobs/view/4506817576",
-      "linkedin_url": "https://www.linkedin.com/jobs/view/4506817576",
-      "location": "Jersey City, NJ, USA",
-      "description": "nan",
-      "score": 0,
-      "is_c2c": false,
-      "rate": "$nan-$nan/nan",
-      "source": "linkedin",
-      "found_at": "2027-01-01T21:02:12.668105"
-    },
-    {
-      "title": "Senior Software Engineer",
-      "company": "Bullhorn Middleware Test Company",
-      "url": "https://www.linkedin.com/jobs/view/4492093608",
-      "location": "Brooklyn, NY, USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525293"
+      "found_at": "2027-01-02T00:56:55.523889"
     },
     {
       "title": "Back End Developer",
@@ -579,51 +126,18 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525307"
+      "found_at": "2027-01-02T01:02:24.817850"
     },
     {
-      "title": "Principal Backend Engineer",
-      "company": "Charter Global",
-      "url": "https://www.linkedin.com/jobs/view/4492448563",
-      "location": "USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525310"
-    },
-    {
-      "title": "Software Engineer - Backend",
-      "company": "Alignerr",
-      "url": "https://www.linkedin.com/jobs/view/4507857606",
-      "location": "Seattle, WA, USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525312"
-    },
-    {
-      "title": "Senior CMS & Backend Engineer (Java/J2EE) // Remote - US // Contract",
-      "company": "TechClub Inc",
-      "url": "https://www.linkedin.com/jobs/view/4507840015",
-      "location": "Alaska, USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525314"
-    },
-    {
-      "title": "Software Engineer",
+      "title": "Senior Software Engineer",
       "company": "Bullhorn Middleware Test Company",
-      "url": "https://www.linkedin.com/jobs/view/4492213236",
+      "url": "https://www.linkedin.com/jobs/view/4492093608",
       "location": "Brooklyn, NY, USA",
       "description": "None",
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525316"
+      "found_at": "2027-01-02T01:02:24.817864"
     },
     {
       "title": "Java Software Engineer (Contract)",
@@ -634,18 +148,29 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525318"
+      "found_at": "2027-01-02T01:02:24.817867"
     },
     {
-      "title": "Java/Jakarta and Database Developer",
-      "company": "Accora Federal",
-      "url": "https://www.linkedin.com/jobs/view/4490813423",
-      "location": "Washington, DC, USA",
+      "title": "Senior CMS & Backend Engineer (Java/J2EE) // Remote - US // Contract",
+      "company": "TechClub Inc",
+      "url": "https://www.linkedin.com/jobs/view/4507840015",
+      "location": "Alaska, USA",
       "description": "None",
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525319"
+      "found_at": "2027-01-02T01:02:24.817869"
+    },
+    {
+      "title": "Java Fullstack Developer with Health Care - Remote - Only W2 Candidates",
+      "company": "Transcend IT Solutions",
+      "url": "https://www.linkedin.com/jobs/view/4507506864",
+      "location": "Chicago, IL, USA",
+      "description": "None",
+      "score": 40,
+      "is_c2c": false,
+      "source": "linkedin_deep",
+      "found_at": "2027-01-02T01:02:24.817870"
     },
     {
       "title": "Senior Java Microservices Developer",
@@ -656,40 +181,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525321"
-    },
-    {
-      "title": "Back End Developer",
-      "company": "Haystack",
-      "url": "https://www.linkedin.com/jobs/view/4506562297",
-      "location": "USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525323"
-    },
-    {
-      "title": "API Platform Engineer",
-      "company": "Eliassen Group",
-      "url": "https://www.linkedin.com/jobs/view/4481891445",
-      "location": "USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525325"
-    },
-    {
-      "title": "Backend Engineer",
-      "company": "Reqroute, Inc",
-      "url": "https://www.linkedin.com/jobs/view/4505391795",
-      "location": "USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525327"
+      "found_at": "2027-01-02T01:02:24.817872"
     },
     {
       "title": "Java Backend Services Developer",
@@ -700,51 +192,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525329"
-    },
-    {
-      "title": "Java Developer [AQ-32881]",
-      "company": "Aquent",
-      "url": "https://www.linkedin.com/jobs/view/4505053043",
-      "location": "Austin, TX, USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525330"
-    },
-    {
-      "title": "Java CMS & GraphQL Backend Engineer (AI-Enabled)",
-      "company": "Pacer Group",
-      "url": "https://www.linkedin.com/jobs/view/4505329013",
-      "location": "USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525332"
-    },
-    {
-      "title": "Senior Backend Engineer, Digital Assets - Java",
-      "company": "Apex Systems",
-      "url": "https://www.linkedin.com/jobs/view/4506831533",
-      "location": "California, USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525334"
-    },
-    {
-      "title": "Job Title:Java Developer - Expert",
-      "company": "Randstad Digital Americas",
-      "url": "https://www.linkedin.com/jobs/view/4505586913",
-      "location": "Austin, TX, USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525336"
+      "found_at": "2027-01-02T01:02:24.817874"
     },
     {
       "title": "Development Engineer",
@@ -755,18 +203,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525337"
-    },
-    {
-      "title": "Business System Analyst || Senior Full-Stack Developer (Java | .NET Core | React | Azure)",
-      "company": "Pacer Group",
-      "url": "https://www.linkedin.com/jobs/view/4505027768",
-      "location": "USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525339"
+      "found_at": "2027-01-02T01:02:24.817876"
     },
     {
       "title": "Java Developer",
@@ -777,7 +214,62 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525341"
+      "found_at": "2027-01-02T01:02:24.817877"
+    },
+    {
+      "title": "Principal Backend Engineer",
+      "company": "Charter Global",
+      "url": "https://www.linkedin.com/jobs/view/4492448563",
+      "location": "USA",
+      "description": "None",
+      "score": 40,
+      "is_c2c": false,
+      "source": "linkedin_deep",
+      "found_at": "2027-01-02T01:02:24.817879"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Bullhorn Middleware Test Company",
+      "url": "https://www.linkedin.com/jobs/view/4492213236",
+      "location": "Brooklyn, NY, USA",
+      "description": "None",
+      "score": 40,
+      "is_c2c": false,
+      "source": "linkedin_deep",
+      "found_at": "2027-01-02T01:02:24.817881"
+    },
+    {
+      "title": "Back End Developer",
+      "company": "Haystack",
+      "url": "https://www.linkedin.com/jobs/view/4506562297",
+      "location": "USA",
+      "description": "None",
+      "score": 40,
+      "is_c2c": false,
+      "source": "linkedin_deep",
+      "found_at": "2027-01-02T01:02:24.817883"
+    },
+    {
+      "title": "Java Developer [AQ-32881]",
+      "company": "Aquent",
+      "url": "https://www.linkedin.com/jobs/view/4505053043",
+      "location": "Austin, TX, USA",
+      "description": "None",
+      "score": 40,
+      "is_c2c": false,
+      "source": "linkedin_deep",
+      "found_at": "2027-01-02T01:02:24.817885"
+    },
+    {
+      "title": "Senior Backend Engineer, Digital Assets - Java",
+      "company": "Apex Systems",
+      "url": "https://www.linkedin.com/jobs/view/4506831533",
+      "location": "California, USA",
+      "description": "None",
+      "score": 40,
+      "is_c2c": false,
+      "source": "linkedin_deep",
+      "found_at": "2027-01-02T01:02:24.817887"
     },
     {
       "title": "Senior Application Developer \u2013 326",
@@ -788,7 +280,18 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525343"
+      "found_at": "2027-01-02T01:02:24.817888"
+    },
+    {
+      "title": "Java Developer",
+      "company": "Global Technical Talent, an Inc. 5000 Company",
+      "url": "https://www.linkedin.com/jobs/view/4505760535",
+      "location": "Mt. Laurel, NJ, USA",
+      "description": "None",
+      "score": 40,
+      "is_c2c": false,
+      "source": "linkedin_deep",
+      "found_at": "2027-01-02T01:02:24.817890"
     },
     {
       "title": "Senior Java Backend Developer",
@@ -799,18 +302,18 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525345"
+      "found_at": "2027-01-02T01:02:24.817891"
     },
     {
-      "title": "Java Engineer",
-      "company": "Client Resources, Inc.",
-      "url": "https://www.linkedin.com/jobs/view/4507051936",
-      "location": "Omaha, NE, USA",
+      "title": "Principal Engineer \u2013 Financial Services & Distributed Systems",
+      "company": "Intellibus",
+      "url": "https://www.linkedin.com/jobs/view/4506225496",
+      "location": "Atlanta, GA, USA",
       "description": "None",
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525347"
+      "found_at": "2027-01-02T01:02:24.817893"
     },
     {
       "title": "Java Cloud Developer",
@@ -821,7 +324,18 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525349"
+      "found_at": "2027-01-02T01:02:24.817895"
+    },
+    {
+      "title": "Java AI Cloud",
+      "company": "Artech",
+      "url": "https://www.linkedin.com/jobs/view/4506318159",
+      "location": "Weehawken, NJ, USA",
+      "description": "None",
+      "score": 40,
+      "is_c2c": false,
+      "source": "linkedin_deep",
+      "found_at": "2027-01-02T01:02:24.817896"
     },
     {
       "title": "Senior Full Stack Java Engineer (React / Node.js)",
@@ -832,7 +346,40 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525351"
+      "found_at": "2027-01-02T01:02:24.817898"
+    },
+    {
+      "title": "Job Title:Java Developer - Expert",
+      "company": "Randstad Digital Americas",
+      "url": "https://www.linkedin.com/jobs/view/4505586913",
+      "location": "Austin, TX, USA",
+      "description": "None",
+      "score": 40,
+      "is_c2c": false,
+      "source": "linkedin_deep",
+      "found_at": "2027-01-02T01:02:24.817899"
+    },
+    {
+      "title": "Business System Analyst || Senior Full-Stack Developer (Java | .NET Core | React | Azure)",
+      "company": "Pacer Group",
+      "url": "https://www.linkedin.com/jobs/view/4505027768",
+      "location": "USA",
+      "description": "None",
+      "score": 40,
+      "is_c2c": false,
+      "source": "linkedin_deep",
+      "found_at": "2027-01-02T01:02:24.817901"
+    },
+    {
+      "title": "Senior AWS Developer",
+      "company": "Mfinite Consulting LLC",
+      "url": "https://www.linkedin.com/jobs/view/4506753642",
+      "location": "Raleigh, NC, USA",
+      "description": "None",
+      "score": 40,
+      "is_c2c": false,
+      "source": "linkedin_deep",
+      "found_at": "2027-01-02T01:02:24.817902"
     },
     {
       "title": "Senior AWS Cloud Developer",
@@ -843,7 +390,18 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525353"
+      "found_at": "2027-01-02T01:02:24.817904"
+    },
+    {
+      "title": "Java Engineer",
+      "company": "Client Resources, Inc.",
+      "url": "https://www.linkedin.com/jobs/view/4507051936",
+      "location": "Omaha, NE, USA",
+      "description": "None",
+      "score": 40,
+      "is_c2c": false,
+      "source": "linkedin_deep",
+      "found_at": "2027-01-02T01:02:24.817905"
     },
     {
       "title": "Senior Java Developer \u2013 Healthcare / PBM Platform",
@@ -854,7 +412,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525355"
+      "found_at": "2027-01-02T01:02:24.817907"
     },
     {
       "title": "Back End Developer",
@@ -865,7 +423,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525357"
+      "found_at": "2027-01-02T01:02:24.817909"
     },
     {
       "title": "Senior Java Engineer - Internal Platforms (Remote)",
@@ -876,7 +434,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525359"
+      "found_at": "2027-01-02T01:02:24.817910"
     },
     {
       "title": "Senior Java Software Engineer (Remote)",
@@ -887,7 +445,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525360"
+      "found_at": "2027-01-02T01:02:24.817912"
     },
     {
       "title": "Java Software Engineer",
@@ -898,7 +456,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525362"
+      "found_at": "2027-01-02T01:02:24.817913"
     },
     {
       "title": "Senior Backend Software Engineer (Java/Spring Boot)",
@@ -909,7 +467,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525364"
+      "found_at": "2027-01-02T01:02:24.817914"
     },
     {
       "title": "Senior Java Developer - Java J2EE, Cursor AI, Claude Code",
@@ -920,7 +478,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525366"
+      "found_at": "2027-01-02T01:02:24.817916"
     },
     {
       "title": "Sr. Java Developer",
@@ -931,7 +489,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525368"
+      "found_at": "2027-01-02T01:02:24.817917"
     },
     {
       "title": "Senior Software Engineer",
@@ -942,7 +500,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525370"
+      "found_at": "2027-01-02T01:02:24.817919"
     },
     {
       "title": "Backend Engineer - AI Platform and Cloud Native Services",
@@ -953,7 +511,18 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525373"
+      "found_at": "2027-01-02T01:02:24.817921"
+    },
+    {
+      "title": "Sr Java Developer [AQ-33202]",
+      "company": "Aquent",
+      "url": "https://www.linkedin.com/jobs/view/4505747342",
+      "location": "Roanoke, TX, USA",
+      "description": "None",
+      "score": 40,
+      "is_c2c": false,
+      "source": "linkedin_deep",
+      "found_at": "2027-01-02T01:02:24.817922"
     },
     {
       "title": "Senior Java Developer",
@@ -964,7 +533,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525375"
+      "found_at": "2027-01-02T01:02:24.817924"
     },
     {
       "title": "Senior Java and Python Engineer with multithreading and low latency - RTH-local to Needham",
@@ -975,7 +544,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525377"
+      "found_at": "2027-01-02T01:02:24.817926"
     },
     {
       "title": "Senior Java Full Stack Developer (contract)",
@@ -986,7 +555,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525379"
+      "found_at": "2027-01-02T01:02:24.817927"
     },
     {
       "title": "Senior Java Software Engineer with AI",
@@ -997,7 +566,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525380"
+      "found_at": "2027-01-02T01:02:24.817929"
     },
     {
       "title": "Senior Java Software Engineer and AI",
@@ -1008,7 +577,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525382"
+      "found_at": "2027-01-02T01:02:24.817930"
     },
     {
       "title": "Senior Backend Developer - Java // Plano, TX Onsite // Contract",
@@ -1019,7 +588,18 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525384"
+      "found_at": "2027-01-02T01:02:24.817932"
+    },
+    {
+      "title": "Forward Deployed Engineer (FDE)",
+      "company": "Intellibus",
+      "url": "https://www.linkedin.com/jobs/view/4506577407",
+      "location": "Jersey City, NJ, USA",
+      "description": "None",
+      "score": 40,
+      "is_c2c": false,
+      "source": "linkedin_deep",
+      "found_at": "2027-01-02T01:02:24.817933"
     },
     {
       "title": "Sr. Technical Architect Java, GCP & AlloyDB",
@@ -1030,7 +610,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525385"
+      "found_at": "2027-01-02T01:02:24.817935"
     },
     {
       "title": "Java Architect with GCP and AlloyDB (W2 role)",
@@ -1041,18 +621,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525387"
-    },
-    {
-      "title": "Java Architect",
-      "company": "MACHINE LEARNING TECHNOLOGIES LLC",
-      "url": "https://www.linkedin.com/jobs/view/4506595437",
-      "location": "Chicago, IL, USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525389"
+      "found_at": "2027-01-02T01:02:24.817937"
     },
     {
       "title": "Full Stack Engineer Hybrid NH W2 Only",
@@ -1063,7 +632,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525391"
+      "found_at": "2027-01-02T01:02:24.817938"
     },
     {
       "title": "Layer7 lead/ Layer7 API Management",
@@ -1074,7 +643,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525392"
+      "found_at": "2027-01-02T01:02:24.817940"
     },
     {
       "title": "Developer",
@@ -1085,7 +654,18 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525394"
+      "found_at": "2027-01-02T01:02:24.817941"
+    },
+    {
+      "title": "Distinguished Engineer \u2013 Fintech & Enterprise Architecture",
+      "company": "Intellibus",
+      "url": "https://www.linkedin.com/jobs/view/4505576897",
+      "location": "Newark, NJ, USA",
+      "description": "None",
+      "score": 40,
+      "is_c2c": false,
+      "source": "linkedin_deep",
+      "found_at": "2027-01-02T01:02:24.817943"
     },
     {
       "title": "Senior Application Developer",
@@ -1096,7 +676,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525395"
+      "found_at": "2027-01-02T01:02:24.817944"
     },
     {
       "title": "Software Engineer II - Java/Kafka/Cloud",
@@ -1107,29 +687,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525397"
-    },
-    {
-      "title": "Senior Java Full Stack Developer",
-      "company": "VeriiPro",
-      "url": "https://www.linkedin.com/jobs/view/4505761231",
-      "location": "McLean, VA, USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525399"
-    },
-    {
-      "title": "Software Developer - Senior",
-      "company": "Huntington National Bank",
-      "url": "https://www.linkedin.com/jobs/view/4490845209",
-      "location": "Columbus, OH, USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525401"
+      "found_at": "2027-01-02T01:02:24.817946"
     },
     {
       "title": "Software Engineer (Hybrid) - 27722",
@@ -1140,18 +698,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525402"
-    },
-    {
-      "title": "Senior Software Engineer",
-      "company": "Choice Hotels International",
-      "url": "https://www.linkedin.com/jobs/view/4500265529",
-      "location": "Scottsdale, AZ, USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525404"
+      "found_at": "2027-01-02T01:02:24.817947"
     },
     {
       "title": "Software Engineer (Hybrid) - 29368",
@@ -1162,18 +709,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525406"
-    },
-    {
-      "title": "Senior Java Microservices Developer",
-      "company": "Cognizant",
-      "url": "https://www.linkedin.com/jobs/view/4491402003",
-      "location": "Orlando, FL, USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525408"
+      "found_at": "2027-01-02T01:02:24.817948"
     },
     {
       "title": "Sr Java Developer",
@@ -1184,18 +720,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525409"
-    },
-    {
-      "title": "Sr. Software Development Engineer, Back End",
-      "company": "PitchBook",
-      "url": "https://www.linkedin.com/jobs/view/4490956747",
-      "location": "Seattle, WA, USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525411"
+      "found_at": "2027-01-02T01:02:24.817950"
     },
     {
       "title": "Software Developer - APIs and Data Services",
@@ -1206,7 +731,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525413"
+      "found_at": "2027-01-02T01:02:24.817951"
     },
     {
       "title": "Senior Java Developer",
@@ -1217,18 +742,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525415"
-    },
-    {
-      "title": "Java Developer- API and Microservices",
-      "company": "Huntington National Bank",
-      "url": "https://www.linkedin.com/jobs/view/4490528305",
-      "location": "Columbus, OH, USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525416"
+      "found_at": "2027-01-02T01:02:24.817953"
     },
     {
       "title": "Senior Java Software Engineer \u2013 Capital Markets",
@@ -1239,51 +753,18 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525418"
+      "found_at": "2027-01-02T01:02:24.817955"
     },
     {
-      "title": "Senior Java Backend Developer",
-      "company": "Cognizant",
-      "url": "https://www.linkedin.com/jobs/view/4497576711",
-      "location": "St Francis, AR, USA",
+      "title": "Senior Java Developer",
+      "company": "Raas Infotek",
+      "url": "https://www.linkedin.com/jobs/view/4507897601",
+      "location": "New York, NY, USA",
       "description": "None",
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525420"
-    },
-    {
-      "title": "Software Engineer III - Java Spring and API",
-      "company": "JPMorganChase",
-      "url": "https://www.linkedin.com/jobs/view/4491048181",
-      "location": "Palo Alto, CA, USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525421"
-    },
-    {
-      "title": "Java Spring Boot Engineer",
-      "company": "Tata Consultancy Services",
-      "url": "https://www.linkedin.com/jobs/view/4454938079",
-      "location": "Phoenix, AZ, USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525423"
-    },
-    {
-      "title": "Java Developer Junior",
-      "company": "SAIC",
-      "url": "https://www.linkedin.com/jobs/view/4482453577",
-      "location": "Ashburn, VA, USA",
-      "description": "None",
-      "score": 40,
-      "is_c2c": false,
-      "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525424"
+      "found_at": "2027-01-02T01:02:24.817956"
     },
     {
       "title": "Sr. Back End Developer",
@@ -1294,7 +775,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525427"
+      "found_at": "2027-01-02T01:02:24.817958"
     },
     {
       "title": "Jr Java Developer",
@@ -1305,7 +786,7 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525428"
+      "found_at": "2027-01-02T01:02:24.817959"
     },
     {
       "title": "Junior Java Developer",
@@ -1316,9 +797,9 @@
       "score": 40,
       "is_c2c": false,
       "source": "linkedin_deep",
-      "found_at": "2027-01-01T21:07:36.525430"
+      "found_at": "2027-01-02T01:02:24.817960"
     }
   ],
-  "exported_at": "2027-01-01T21:07:36.525432",
-  "count": 112
+  "exported_at": "2027-01-02T01:02:24.817962",
+  "count": 71
 }
